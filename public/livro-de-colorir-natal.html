@@ -1116,76 +1116,6 @@
       }
 
       /* ==========================================================================
-         8. SEÇÃO "TRAÇO CERTO PARA CADA IDADE"
-         ========================================================================== */
-      .ages-grid {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 18px;
-      }
-
-      @media (min-width: 768px) {
-        .ages-grid {
-          grid-template-columns: repeat(3, 1fr);
-          gap: 22px;
-        }
-      }
-
-      .age-card {
-        background: #FFFFFF;
-        border-radius: 22px;
-        border: 2px solid var(--cor-borda);
-        box-shadow: var(--sombra-card);
-        padding: 22px 18px;
-        text-align: center;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        gap: 14px;
-        transition: transform 0.25s ease;
-      }
-
-      .age-card:hover {
-        transform: translateY(-4px);
-        border-color: var(--cor-dourado);
-      }
-
-      .age-badge {
-        display: inline-block;
-        background: var(--cor-verde-escuro);
-        color: #FFFFFF;
-        font-family: var(--fonte-titulo);
-        font-weight: 700;
-        font-size: 1rem;
-        padding: 6px 18px;
-        border-radius: 9999px;
-      }
-
-      .age-desc {
-        font-weight: 700;
-        font-size: 1.05rem;
-        color: var(--cor-texto);
-      }
-
-      .age-preview-box {
-        width: 100%;
-        height: 140px;
-        border-radius: 14px;
-        border: 2px dashed #D9D2C7;
-        background: #FCFAF6;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        overflow: hidden;
-      }
-
-      .age-preview-box img {
-        max-width: 90%;
-        max-height: 90%;
-        object-fit: contain;
-      }
-
-      /* ==========================================================================
          9. SEÇÃO "3 PASSOS"
          ========================================================================== */
       .steps-wrap {
@@ -1802,24 +1732,6 @@
       .theme-green .inside-count {
         background: #D1FAE5;
         color: #065F46;
-      }
-
-      .theme-green .age-card {
-        border-color: #A7F3D0;
-        box-shadow: 0 10px 24px -6px rgba(5, 150, 105, 0.12);
-      }
-
-      .theme-green .age-card:hover {
-        border-color: #059669;
-      }
-
-      .theme-green .age-badge {
-        background: linear-gradient(135deg, #059669 0%, #065F46 100%);
-      }
-
-      .theme-green .age-preview-box {
-        border-color: #6EE7B7;
-        background: #F7FCF9;
       }
 
       .theme-green .guarantee-card {
@@ -3957,50 +3869,6 @@
             <button class="carousel-btn prev-btn" aria-label="Slide anterior">❮</button>
             <div class="carousel-dots" id="dots-kids"></div>
             <button class="carousel-btn next-btn" aria-label="Próximo slide">❯</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. SEÇÃO "TRAÇO CERTO PARA CADA IDADE" (TEMA VERDE) -->
-    <section class="section-wrap theme-green reveal">
-      <div class="bg-snowflakes" aria-hidden="true"></div>
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-tag">Desenvolvimento Infantil</div>
-          <h2 class="text-balance">Traço certo para cada idade</h2>
-          <p>Atividades pensadas para não frustrar os menores e desafiar os maiores.</p>
-        </div>
-
-        <div class="ages-grid">
-          <div class="age-card">
-            <div>
-              <span class="age-badge">3 a 5 anos</span>
-              <p class="age-desc" style="margin-top: 12px;">Desenhos grandes e contornos simples</p>
-            </div>
-            <div class="age-preview-box">
-              <img src="/assets/images/coloring_page_reindeer_1792843837266.jpg" alt="Exemplo para 3 a 5 anos" loading="lazy" />
-            </div>
-          </div>
-
-          <div class="age-card">
-            <div>
-              <span class="age-badge">6 a 8 anos</span>
-              <p class="age-desc" style="margin-top: 12px;">Desenhos médios e cheios de fofura</p>
-            </div>
-            <div class="age-preview-box">
-              <img src="/assets/images/coloring_page_santa_1792843835372.jpg" alt="Exemplo para 6 a 8 anos" loading="lazy" />
-            </div>
-          </div>
-
-          <div class="age-card">
-            <div>
-              <span class="age-badge">9 a 10 anos</span>
-              <p class="age-desc" style="margin-top: 12px;">Mais detalhes para soltar a imaginação</p>
-            </div>
-            <div class="age-preview-box">
-              <img src="/assets/images/coloring_page_tree_1792843837343.jpg" alt="Exemplo para 9 a 10 anos" loading="lazy" />
-            </div>
           </div>
         </div>
       </div>
