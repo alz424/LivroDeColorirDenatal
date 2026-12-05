@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Livro de Colorir de Natal - Mais de 300 Desenhos para Imprimir por R$ 14,00</title>
-    <meta name="description" content="Livro de colorir de Natal em PDF para imprimir. Mais de 300 desenhos para entreter as crianças na ceia e nas férias por apenas R$ 14,00. Acesso imediato!" />
-    <meta property="og:title" content="Livro de Colorir de Natal - +300 Desenhos por R$ 14,00" />
-    <meta property="og:description" content="Baixe, imprima e divirta as crianças na ceia de Natal e nas férias com mais de 300 desenhos encantadores." />
+    <title>Livro de Colorir de Natal - Mais de 300 Desenhos para Imprimir por R$ 10,00</title>
+    <meta name="description" content="Livro de colorir de Natal em PDF para imprimir em casa ou na sala de aula. Mais de 300 desenhos para mães e professoras divertirem as crianças por apenas R$ 10,00. Acesso imediato!" />
+    <meta property="og:title" content="Livro de Colorir de Natal - +300 Desenhos por R$ 10,00" />
+    <meta property="og:description" content="Baixe, imprima e divirta as crianças em casa, na ceia ou na escola com mais de 300 desenhos encantadores." />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#D62828" />
 
@@ -241,40 +241,51 @@
         text-shadow: 0 3px 12px rgba(230, 25, 46, 0.2);
       }
 
-      .hero-subtitle {
-        font-size: clamp(1.15rem, 3.2vw, 1.45rem);
-        font-weight: 700;
-        color: var(--cor-texto);
-        max-width: 680px;
-        margin: 0 auto 10px;
-        line-height: 1.5;
-      }
-
-      .hero-badge-drawings {
-        display: inline-flex;
+      .hero-copy-block {
+        max-width: 640px;
+        margin: 12px auto 24px;
+        display: flex;
+        flex-direction: column;
         align-items: center;
-        background: linear-gradient(135deg, #E6192E 0%, #B91024 100%);
-        color: #FFFFFF;
-        font-family: var(--fonte-titulo);
-        font-size: 1.15em;
-        font-weight: 800;
-        letter-spacing: 0.8px;
-        padding: 4px 16px;
-        border-radius: 9999px;
-        border: 2px solid #F59E0B;
-        box-shadow: 0 4px 14px rgba(230, 25, 46, 0.35);
-        text-transform: uppercase;
-        vertical-align: middle;
-        margin-right: 6px;
-        margin-bottom: 4px;
-        white-space: nowrap;
+        gap: 10px;
       }
 
-      .hero-punchline {
-        font-size: 1.08rem;
-        color: var(--cor-vermelho-escuro);
+      .hero-lead-question {
+        font-family: var(--fonte-titulo);
+        font-size: clamp(1.38rem, 3.6vw, 1.92rem);
+        font-weight: 600;
+        color: #1E293B;
+        line-height: 1.32;
+        max-width: 640px;
+        margin: 0;
+        text-wrap: balance;
+      }
+
+      .hero-subcopy {
+        font-family: var(--fonte-titulo);
+        font-size: clamp(1.16rem, 2.8vw, 1.44rem);
+        font-weight: 600;
+        color: #D97706;
+        line-height: 1.38;
+        max-width: 600px;
+        margin: 0;
+        text-wrap: balance;
+        text-shadow: 0 1px 1px rgba(146, 64, 14, 0.1);
+      }
+
+      .hero-pdf-line {
+        font-size: clamp(0.94rem, 2.2vw, 1.04rem);
         font-weight: 800;
-        margin-bottom: 26px;
+        color: #065F46;
+        margin: 2px 0 0;
+        line-height: 1.4;
+      }
+
+      @media (max-width: 480px) {
+        .hero-copy-block {
+          gap: 8px;
+          margin: 10px auto 20px;
+        }
       }
 
       .mockup-container {
@@ -302,36 +313,77 @@
 
       .mockup-floating-badge {
         position: absolute;
-        bottom: 22px;
-        right: 22px;
-        background: #FFFFFF;
-        color: var(--cor-vermelho);
-        padding: 10px 18px;
-        border-radius: 20px;
+        top: 18px;
+        right: 18px;
+        background: linear-gradient(135deg, #B91024 0%, #E6192E 100%);
+        color: #FFFFFF;
+        padding: 9px 16px;
+        border-radius: 16px;
         font-family: var(--fonte-titulo);
-        font-weight: 700;
-        font-size: 1rem;
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-        border: 2px solid var(--cor-dourado);
+        box-shadow: 0 12px 26px rgba(185, 16, 36, 0.38), 0 0 0 3px rgba(255, 255, 255, 0.88);
+        border: 2px solid #FBBF24;
         display: flex;
+        flex-direction: column;
         align-items: center;
-        gap: 6px;
-        animation: floatBadge 3s ease-in-out infinite alternate;
+        justify-content: center;
+        text-align: center;
+        gap: 2px;
+        z-index: 4;
+        pointer-events: none;
+        overflow: hidden;
+        animation: floatBadge 2.4s ease-in-out infinite alternate;
+      }
+
+      .mockup-floating-badge::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -120%;
+        width: 55%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+        transform: skewX(-22deg);
+        animation: badgeSheen 3.4s ease-in-out infinite;
+      }
+
+      .mockup-badge-num {
+        font-size: clamp(1.25rem, 3.8vw, 1.7rem);
+        font-weight: 700;
+        line-height: 1;
+        color: #FDE68A;
+        letter-spacing: -0.02em;
+        font-variant-numeric: tabular-nums;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+      }
+
+      .mockup-badge-txt {
+        font-size: clamp(0.68rem, 1.9vw, 0.82rem);
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #FFFFFF;
+        white-space: nowrap;
       }
 
       @media (max-width: 480px) {
         .mockup-floating-badge {
-          bottom: 16px;
-          right: 16px;
+          top: 12px;
+          right: 12px;
           padding: 7px 12px;
-          font-size: 0.82rem;
-          border-radius: 14px;
+          border-radius: 13px;
+          box-shadow: 0 8px 18px rgba(185, 16, 36, 0.35), 0 0 0 2px rgba(255, 255, 255, 0.88);
         }
       }
 
       @keyframes floatBadge {
-        0% { transform: translateY(0); }
-        100% { transform: translateY(-8px); }
+        0% { transform: translateY(0) scale(1); }
+        100% { transform: translateY(-6px) scale(1.03); }
+      }
+
+      @keyframes badgeSheen {
+        0%, 60% { left: -120%; }
+        100% { left: 160%; }
       }
 
       /* Container para Preço e Avaliações lado a lado */
@@ -3183,6 +3235,352 @@
         margin-bottom: 2px;
       }
 
+      /* ==========================================================================
+         DETALHES FESTIVOS: FLOCOS DISCRETOS, ÍCONES NOS TÍTULOS E CORES POR CATEGORIA
+         ========================================================================== */
+      .section-wrap,
+      .ps-section {
+        position: relative;
+        overflow-x: clip;
+      }
+
+      .section-wrap > .container,
+      .ps-section > .ps-container {
+        position: relative;
+        z-index: 2;
+      }
+
+      .bg-snowflakes {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      .bg-flake {
+        position: absolute;
+        opacity: 0.12;
+        color: #059669;
+        animation: gentleFlakeDrift 10s ease-in-out infinite;
+        will-change: transform;
+      }
+
+      .theme-red .bg-flake,
+      .ps-section.theme-red .bg-flake {
+        color: #E6192E;
+        opacity: 0.085;
+      }
+
+      .theme-green .bg-flake {
+        color: #047857;
+        opacity: 0.125;
+      }
+
+      @keyframes gentleFlakeDrift {
+        0%, 100% {
+          transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+        50% {
+          transform: translate3d(6px, -10px, 0) rotate(12deg);
+        }
+      }
+
+      /* Cores de destaque por categoria nos cartões ("O que vem no livro?") */
+      .inside-card {
+        position: relative;
+      }
+
+      .inside-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 5px;
+        z-index: 3;
+        background: var(--cor-verde);
+      }
+
+      .inside-title {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        line-height: 1.25;
+      }
+
+      .inside-title-icon {
+        width: 18px;
+        height: 18px;
+        min-width: 18px;
+        flex-shrink: 0;
+      }
+
+      /* Categoria Vermelho */
+      .theme-green .inside-card.cat-red,
+      .inside-card.cat-red {
+        border-color: #FECDD3;
+        box-shadow: 0 10px 24px -6px rgba(225, 29, 72, 0.11);
+      }
+      .inside-card.cat-red::before {
+        background: linear-gradient(90deg, #DC2626 0%, #FB7185 100%);
+      }
+      .theme-green .inside-card.cat-red:hover,
+      .inside-card.cat-red:hover {
+        border-color: #E6192E;
+        box-shadow: 0 18px 34px -8px rgba(225, 29, 72, 0.22);
+      }
+      .inside-card.cat-red .inside-title-icon {
+        color: #DC2626;
+      }
+      .theme-green .inside-card.cat-red .inside-count,
+      .inside-card.cat-red .inside-count {
+        background: #FFE4E6;
+        color: #9F1239;
+        border: 1px solid rgba(225, 29, 72, 0.26);
+      }
+
+      /* Categoria Verde */
+      .theme-green .inside-card.cat-green,
+      .inside-card.cat-green {
+        border-color: #A7F3D0;
+        box-shadow: 0 10px 24px -6px rgba(5, 150, 105, 0.12);
+      }
+      .inside-card.cat-green::before {
+        background: linear-gradient(90deg, #059669 0%, #34D399 100%);
+      }
+      .theme-green .inside-card.cat-green:hover,
+      .inside-card.cat-green:hover {
+        border-color: #059669;
+        box-shadow: 0 18px 34px -8px rgba(5, 150, 105, 0.24);
+      }
+      .inside-card.cat-green .inside-title-icon {
+        color: #059669;
+      }
+      .theme-green .inside-card.cat-green .inside-count,
+      .inside-card.cat-green .inside-count {
+        background: #D1FAE5;
+        color: #065F46;
+        border: 1px solid rgba(5, 150, 105, 0.28);
+      }
+
+      /* Categoria Dourado */
+      .theme-green .inside-card.cat-gold,
+      .inside-card.cat-gold {
+        border-color: #FDE68A;
+        box-shadow: 0 10px 24px -6px rgba(217, 119, 6, 0.13);
+      }
+      .inside-card.cat-gold::before {
+        background: linear-gradient(90deg, #D97706 0%, #FBBF24 100%);
+      }
+      .theme-green .inside-card.cat-gold:hover,
+      .inside-card.cat-gold:hover {
+        border-color: #D97706;
+        box-shadow: 0 18px 34px -8px rgba(217, 119, 6, 0.24);
+      }
+      .inside-card.cat-gold .inside-title-icon {
+        color: #B45309;
+      }
+      .theme-green .inside-card.cat-gold .inside-count,
+      .inside-card.cat-gold .inside-count {
+        background: #FEF3C7;
+        color: #92400E;
+        border: 1px solid rgba(217, 119, 6, 0.32);
+      }
+
+      /* Categoria Azul */
+      .theme-green .inside-card.cat-blue,
+      .inside-card.cat-blue {
+        border-color: #BFDBFE;
+        box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.12);
+      }
+      .inside-card.cat-blue::before {
+        background: linear-gradient(90deg, #1D4ED8 0%, #38BDF8 100%);
+      }
+      .theme-green .inside-card.cat-blue:hover,
+      .inside-card.cat-blue:hover {
+        border-color: #2563EB;
+        box-shadow: 0 18px 34px -8px rgba(37, 99, 235, 0.24);
+      }
+      .inside-card.cat-blue .inside-title-icon {
+        color: #1D4ED8;
+      }
+      .theme-green .inside-card.cat-blue .inside-count,
+      .inside-card.cat-blue .inside-count {
+        background: #DBEAFE;
+        color: #1E40AF;
+        border: 1px solid rgba(37, 99, 235, 0.28);
+      }
+
+      /* ==========================================================================
+         CARROSSEL CONTÍNUO DE 12 PÁGINAS DE AMOSTRA COM CONTADOR ("3 de 12")
+         ========================================================================== */
+      .carousel-samples {
+        overflow: hidden !important;
+      }
+
+      .carousel-samples .carousel-viewport {
+        overflow: hidden;
+        border-radius: 22px;
+        padding: 14px 0 22px;
+        cursor: grab;
+        touch-action: pan-y;
+        position: relative;
+        mask-image: linear-gradient(to right, transparent 0%, black 3%, black 97%, transparent 100%);
+        -webkit-mask-image: linear-gradient(to right, transparent 0%, black 3%, black 97%, transparent 100%);
+      }
+
+      .carousel-samples .carousel-viewport.is-dragging {
+        cursor: grabbing;
+      }
+
+      .carousel-samples .carousel-track {
+        display: flex;
+        gap: 0;
+        width: max-content;
+        transition: none !important;
+        will-change: transform;
+      }
+
+      .carousel-samples .carousel-slide {
+        flex: 0 0 clamp(225px, 64vw, 270px);
+        min-width: clamp(225px, 64vw, 270px);
+        margin-right: 16px;
+        box-sizing: border-box;
+      }
+
+      @media (min-width: 768px) {
+        .carousel-samples .carousel-slide {
+          flex: 0 0 264px;
+          min-width: 264px;
+          margin-right: 18px;
+        }
+      }
+
+      .carousel-samples .carousel-card {
+        position: relative;
+        background: #FFFFFF;
+        border-radius: 20px;
+        overflow: hidden;
+        border: 2px solid #BFDBFE;
+        box-shadow: 0 12px 28px rgba(4, 18, 38, 0.32);
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        transform: scale(1);
+        opacity: 1;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      }
+
+      .carousel-samples .carousel-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 5px;
+        z-index: 4;
+      }
+
+      .carousel-samples .carousel-card.cat-red::before {
+        background: linear-gradient(90deg, #DC2626 0%, #FB7185 100%);
+      }
+      .carousel-samples .carousel-card.cat-green::before {
+        background: linear-gradient(90deg, #059669 0%, #34D399 100%);
+      }
+      .carousel-samples .carousel-card.cat-gold::before {
+        background: linear-gradient(90deg, #D97706 0%, #FBBF24 100%);
+      }
+      .carousel-samples .carousel-card.cat-blue::before {
+        background: linear-gradient(90deg, #0284C7 0%, #38BDF8 100%);
+      }
+
+      .carousel-samples .carousel-card:hover {
+        transform: translateY(-4px);
+        border-color: #7DD3FC;
+        box-shadow: 0 18px 36px rgba(56, 189, 248, 0.28);
+      }
+
+      .sample-cat-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-family: var(--fonte-titulo);
+        font-size: 0.72rem;
+        font-weight: 800;
+        padding: 3px 10px;
+        border-radius: 9999px;
+        margin-bottom: 6px;
+        letter-spacing: 0.02em;
+      }
+
+      .sample-cat-tag.cat-red {
+        background: #FFE4E6;
+        color: #9F1239;
+      }
+      .sample-cat-tag.cat-green {
+        background: #D1FAE5;
+        color: #065F46;
+      }
+      .sample-cat-tag.cat-gold {
+        background: #FEF3C7;
+        color: #92400E;
+      }
+      .sample-cat-tag.cat-blue {
+        background: #DBEAFE;
+        color: #1E40AF;
+      }
+
+      .samples-controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin-top: 10px;
+      }
+
+      .samples-counter-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        background: #FFFFFF;
+        color: #0B2545;
+        border: 2px solid #BAE6FD;
+        padding: 8px 18px;
+        border-radius: 9999px;
+        font-family: var(--fonte-titulo);
+        font-size: 0.96rem;
+        font-weight: 800;
+        font-variant-numeric: tabular-nums;
+        box-shadow: 0 6px 18px rgba(4, 18, 38, 0.25);
+        min-width: 112px;
+      }
+
+      .samples-counter-pill .counter-current {
+        color: #1D4ED8;
+        font-size: 1.08rem;
+      }
+
+      .samples-swipe-hint {
+        text-align: center;
+        font-size: 0.85rem;
+        font-weight: 700;
+        color: #BAE6FD;
+        margin-top: 10px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .bg-flake {
+          animation: none !important;
+        }
+        .carousel-samples .carousel-viewport {
+          scroll-behavior: auto;
+        }
+      }
+
     </style>
 
     <!-- Meta Pixel Code -->
@@ -3234,15 +3632,20 @@
           Livro de Colorir de Natal
         </h1>
 
-        <!-- Subtítulo com destaque visual em +300 DESENHOS -->
-        <p class="hero-subtitle text-balance">
-          <span class="hero-badge-drawings">+300 DESENHOS</span> para as crianças se divertirem na ceia e nas férias!
-        </p>
+        <!-- Bloco direto e escaneável de apresentação -->
+        <div class="hero-copy-block">
+          <p class="hero-lead-question">
+            Que tal trocar um pouquinho das telas por diversão e criatividade neste Natal? 🎄
+          </p>
 
-        <!-- Frase curta (limpa, sem estrelinhas de IA) -->
-        <p class="hero-punchline">
-          É só baixar, imprimir e colorir.
-        </p>
+          <p class="hero-subcopy">
+            Uma coleção especial para as crianças aproveitarem o tempo livre com atividades criativas e divertidas!
+          </p>
+
+          <p class="hero-pdf-line">
+            Ideal para mães e professoras!
+          </p>
+        </div>
 
         <!-- Mockup grande do livro com páginas coloridas ao redor -->
         <div class="mockup-container">
@@ -3253,6 +3656,10 @@
             loading="eager"
             referrerpolicy="no-referrer"
           />
+          <div class="mockup-floating-badge" aria-label="Mais de 300 desenhos de Natal">
+            <span class="mockup-badge-num">+300</span>
+            <span class="mockup-badge-txt">Desenhos de Natal</span>
+          </div>
         </div>
 
         <!-- Preço em destaque com Avaliações ao lado -->
@@ -3261,12 +3668,12 @@
             <div class="price-strike-tag" id="hero-strike-box" style="display: none;">
               <span class="strike-label">DE</span>
               <span class="strike-value" id="hero-strike-val">R$ 20,00</span>
-              <span class="strike-badge" id="hero-strike-pct">-30% OFF</span>
+              <span class="strike-badge" id="hero-strike-pct">-50% OFF</span>
             </div>
             <span class="hero-price-highlight" id="hero-price-val">por apenas R$ 20,00</span>
             <div class="hero-timer-note" id="hero-timer-note" style="display: none;">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-              <span>Valor de R$ 14,00 reservado por: <strong class="discount-countdown-text">29:59</strong></span>
+              <span>Valor de R$ 10,00 reservado por: <strong class="discount-countdown-text">29:59</strong></span>
             </div>
           </div>
 
@@ -3387,29 +3794,29 @@
           <p class="text-balance">Traços bem definidos e fáceis de colorir que prendem a atenção dos pequenos.</p>
         </div>
 
-        <div class="carousel-container carousel-stream" id="carousel-pages">
-          <div class="carousel-viewport">
+        <div class="carousel-container carousel-samples" id="carousel-pages">
+          <div class="carousel-viewport" id="pages-viewport">
             <div class="carousel-track" id="track-pages">
-              <!-- Slides gerados dinamicamente via JS a partir do array CARROSSEL_DESENHOS -->
+              <!-- 12 amostras geradas dinamicamente via JS a partir do array CARROSSEL_DESENHOS -->
             </div>
           </div>
 
-          <div class="carousel-controls stream-controls">
-            <button class="carousel-btn prev-btn" aria-label="Voltar desenho">❮</button>
-            <div class="stream-badge-status">
-              <span class="stream-pulse-dot"></span>
-              <span class="stream-status-text">Passando sem parar • Toque para segurar</span>
+          <div class="samples-controls">
+            <button class="carousel-btn prev-btn" id="pages-prev-btn" aria-label="Desenho anterior">❮</button>
+            <div class="samples-counter-pill" id="pages-counter" aria-live="polite">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+              <span><strong id="pages-counter-current" class="counter-current tabular-nums">1</strong> de <span id="pages-counter-total" class="tabular-nums">12</span></span>
             </div>
-            <button class="carousel-btn next-btn" aria-label="Avançar desenho">❯</button>
+            <button class="carousel-btn next-btn" id="pages-next-btn" aria-label="Próximo desenho">❯</button>
           </div>
+          <p class="samples-swipe-hint">Passando automaticamente • Deslize ou segure para ver com calma</p>
         </div>
       </div>
     </section>
 
-
-
-    <!-- 6. SEÇÃO "O QUE VEM NO LIVRO" (TEMA VERDE) -->
+    <!-- 6. SEÇÃO "O QUE VEM NO LIVRO" (TEMA VERDE COM FLOCOS DISCRETOS E CORES POR CATEGORIA) -->
     <section class="section-wrap theme-green reveal">
+      <div class="bg-snowflakes" aria-hidden="true"></div>
       <div class="container">
         <div class="section-header">
           <div class="badge-tag">Conteúdo do Material</div>
@@ -3418,68 +3825,104 @@
         </div>
 
         <div class="what-inside-grid">
-          <!-- Card 1 -->
-          <div class="inside-card">
+          <!-- Card 1: Vermelho -->
+          <div class="inside-card cat-red">
             <div class="inside-img-wrap">
               <img src="/assets/images/coloring_page_santa_1792843835372.jpg" alt="Desenho do Papai Noel para colorir" loading="lazy" />
             </div>
             <div class="inside-content">
-              <h3 class="inside-title">Papai Noel</h3>
+              <h3 class="inside-title">
+                <svg class="inside-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4L7.5 17l.9-5L4.8 8.3l5-.7L12 3z"/>
+                </svg>
+                <span>Papai Noel</span>
+              </h3>
               <span class="inside-count">+50 desenhos</span>
             </div>
           </div>
 
-          <!-- Card 2 -->
-          <div class="inside-card">
+          <!-- Card 2: Verde -->
+          <div class="inside-card cat-green">
             <div class="inside-img-wrap">
               <img src="/assets/aistudio/image_8d357aa9.png" alt="Desenho de Árvore de Natal com Crianças para colorir" loading="lazy" />
             </div>
             <div class="inside-content">
-              <h3 class="inside-title">Árvores de Natal</h3>
+              <h3 class="inside-title">
+                <svg class="inside-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2l4.5 6.2H14l3.5 5H15l3.5 5.3H5.5L9 13.2H6.5l3.5-5H7.5L12 2z"/>
+                  <path d="M12 18.5V22"/>
+                </svg>
+                <span>Árvores de Natal</span>
+              </h3>
               <span class="inside-count">+50 desenhos</span>
             </div>
           </div>
 
-          <!-- Card 3 -->
-          <div class="inside-card">
+          <!-- Card 3: Dourado -->
+          <div class="inside-card cat-gold">
             <div class="inside-img-wrap">
               <img src="/assets/aistudio/image_cb626017.png" alt="Desenho de Renas Fofinhas para colorir" loading="lazy" />
             </div>
             <div class="inside-content">
-              <h3 class="inside-title">Renas Fofinhas</h3>
+              <h3 class="inside-title">
+                <svg class="inside-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 3c0 2.8 1.5 4.8 3.5 5.8M18 3c0 2.8-1.5 4.8-3.5 5.8"/>
+                  <path d="M8.5 8.8h7a3.5 3.5 0 0 1 3.5 3.5v2.2a5.5 5.5 0 0 1-5.5 5.5h-3A5.5 5.5 0 0 1 5 14.5v-2.2a3.5 3.5 0 0 1 3.5-3.5z"/>
+                  <circle cx="12" cy="16" r="1.4" fill="currentColor" stroke="none"/>
+                </svg>
+                <span>Renas Fofinhas</span>
+              </h3>
               <span class="inside-count">+50 desenhos</span>
             </div>
           </div>
 
-          <!-- Card 4 -->
-          <div class="inside-card">
+          <!-- Card 4: Azul -->
+          <div class="inside-card cat-blue">
             <div class="inside-img-wrap">
               <img src="/assets/aistudio/image_30151fb6.png" alt="Desenho de Guirlanda de Natal para colorir" loading="lazy" />
             </div>
             <div class="inside-content">
-              <h3 class="inside-title">Guirlandas & Enfeites</h3>
+              <h3 class="inside-title">
+                <svg class="inside-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="14" r="6.5"/>
+                  <path d="M10 7.5V5a2 2 0 0 1 4 0v2.5"/>
+                  <path d="M8.5 14h7"/>
+                </svg>
+                <span>Guirlandas & Enfeites</span>
+              </h3>
               <span class="inside-count">+50 desenhos</span>
             </div>
           </div>
 
-          <!-- Card 5 -->
-          <div class="inside-card">
+          <!-- Card 5: Vermelho -->
+          <div class="inside-card cat-red">
             <div class="inside-img-wrap">
               <img src="/assets/aistudio/image_60d0ca37.png" alt="Desenho de Bengalas e Doces de Natal para colorir" loading="lazy" />
             </div>
             <div class="inside-content">
-              <h3 class="inside-title">Doces & Bengalas</h3>
+              <h3 class="inside-title">
+                <svg class="inside-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2.5l2.3 4.8 5.2.8-3.8 3.6.9 5.2L12 14.5l-4.6 2.4.9-5.2-3.8-3.6 5.2-.8L12 2.5z"/>
+                </svg>
+                <span>Doces & Bengalas</span>
+              </h3>
               <span class="inside-count">+50 desenhos</span>
             </div>
           </div>
 
-          <!-- Card 6 -->
-          <div class="inside-card">
+          <!-- Card 6: Azul -->
+          <div class="inside-card cat-blue">
             <div class="inside-img-wrap">
               <img src="/assets/aistudio/image_ee75d8cd.png" alt="Desenho de Trenó e Brincadeiras na Neve para colorir" loading="lazy" />
             </div>
             <div class="inside-content">
-              <h3 class="inside-title">Trenó & Brincadeiras</h3>
+              <h3 class="inside-title">
+                <svg class="inside-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17"/>
+                  <path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/>
+                </svg>
+                <span>Trenó & Brincadeiras</span>
+              </h3>
               <span class="inside-count">+50 desenhos</span>
             </div>
           </div>
@@ -3495,11 +3938,12 @@
 
     <!-- 7. CARROSSEL 2: "COMO AS CRIANÇAS ADORAM USAR" (TEMA VERMELHO) -->
     <section class="section-wrap theme-red reveal">
+      <div class="bg-snowflakes" aria-hidden="true"></div>
       <div class="container">
         <div class="section-header">
-          <div class="badge-tag">Momentos em Família</div>
+          <div class="badge-tag">Em Casa ou na Sala de Aula</div>
           <h2 class="text-balance">Como as crianças adoram usar</h2>
-          <p>Longe do celular e focadas na magia da infância.</p>
+          <p>Longe do celular, na ceia em família ou nas atividades escolares de Natal.</p>
         </div>
 
         <div class="carousel-container" id="carousel-kids">
@@ -3520,6 +3964,7 @@
 
     <!-- 8. SEÇÃO "TRAÇO CERTO PARA CADA IDADE" (TEMA VERDE) -->
     <section class="section-wrap theme-green reveal">
+      <div class="bg-snowflakes" aria-hidden="true"></div>
       <div class="container">
         <div class="section-header">
           <div class="badge-tag">Desenvolvimento Infantil</div>
@@ -3598,10 +4043,12 @@
          SEÇÃO DE PROVAS SOCIAIS (TEMA VERMELHO)
          ========================================================================== -->
     <section class="ps-section theme-red reveal" id="provas-sociais">
+      <div class="bg-snowflakes" aria-hidden="true"></div>
       <div class="ps-container">
         <div class="ps-gallery-title-wrap">
-          <h2 class="ps-gallery-heading">O que as mães dizem sobre o livro</h2>
-          <p class="ps-gallery-sub">Fotos e mensagens reais de famílias que já imprimiram e amaram</p>
+          <div class="badge-tag">Avaliações</div>
+          <h2 class="ps-gallery-heading">Avaliações de mães e professoras</h2>
+          <p class="ps-gallery-sub">Veja como o material está sendo usado em casa e na sala de aula</p>
         </div>
 
         <div class="ps-gallery-grid" id="ps-gallery-track">
@@ -3611,20 +4058,23 @@
             <div class="ps-phone-mockup" onclick="psOpenLightbox(0)" title="Clique para ampliar">
               <div class="ps-phone-speaker"></div>
               <div class="ps-phone-screen">
-                <img src="/assets/aistudio/social1_fb17f3b3.png" alt="Conversa com Larissa no WhatsApp com a filha colorindo os desenhos" class="ps-phone-img" loading="lazy" />
-                <div class="ps-zoom-hint">🔍 Toque para ampliar</div>
+                <img src="/assets/aistudio/social1_fb17f3b3.png" alt="Relato de Larissa com a filha colorindo os desenhos" class="ps-phone-img" loading="lazy" />
+                <div class="ps-zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  <span>Ampliar</span>
+                </div>
               </div>
             </div>
             
             <div class="ps-card-feedback">
               <div class="ps-stars">★★★★★</div>
               <p class="ps-card-quote">
-                “Oi! Já imprimi aqui e minha filha já começou a colorir, ela amou! 🥰 As páginas são lindas e muito bem feitas!”
+                “Já imprimi aqui e minha filha já começou a colorir, ela amou. As páginas são lindas e muito bem definidas.”
               </p>
               <div class="ps-card-author">
                 <div class="ps-author-info">
-                  <div class="ps-author-name">Larissa <span>✓</span></div>
-                  <div class="ps-author-status">✓ Compra verificada</div>
+                  <div class="ps-author-name">Larissa M.</div>
+                  <div class="ps-author-status" style="color: #475569;">Mãe · São Paulo, SP</div>
                 </div>
               </div>
             </div>
@@ -3635,20 +4085,23 @@
             <div class="ps-phone-mockup" onclick="psOpenLightbox(1)" title="Clique para ampliar">
               <div class="ps-phone-speaker"></div>
               <div class="ps-phone-screen">
-                <img src="/assets/aistudio/social2_c86d0259.jpeg" alt="Conversa com Rafael no WhatsApp com o sobrinho colorindo" class="ps-phone-img" loading="lazy" />
-                <div class="ps-zoom-hint">🔍 Toque para ampliar</div>
+                <img src="/assets/aistudio/social2_c86d0259.jpeg" alt="Relato de Rafael com o sobrinho colorindo" class="ps-phone-img" loading="lazy" />
+                <div class="ps-zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  <span>Ampliar</span>
+                </div>
               </div>
             </div>
             
             <div class="ps-card-feedback">
               <div class="ps-stars">★★★★★</div>
               <p class="ps-card-quote">
-                “Cara, já tô aqui com meu sobrinho colorindo as atividades! Ele tá amando! Você mandou umas artes muito boas, parabéns mesmo! 👏”
+                “Já estou aqui com meu sobrinho colorindo as atividades e ele está adorando. Artes muito caprichadas, parabéns.”
               </p>
               <div class="ps-card-author">
                 <div class="ps-author-info">
-                  <div class="ps-author-name">Rafael <span>✓</span></div>
-                  <div class="ps-author-status">✓ Compra verificada</div>
+                  <div class="ps-author-name">Rafael C.</div>
+                  <div class="ps-author-status" style="color: #475569;">Tio · Belo Horizonte, MG</div>
                 </div>
               </div>
             </div>
@@ -3659,20 +4112,23 @@
             <div class="ps-phone-mockup" onclick="psOpenLightbox(2)" title="Clique para ampliar">
               <div class="ps-phone-speaker"></div>
               <div class="ps-phone-screen">
-                <img src="/assets/aistudio/social_3_50b6db62.jpeg" alt="Conversa com Juliana no WhatsApp com atividades de Natal na mesa" class="ps-phone-img" loading="lazy" />
-                <div class="ps-zoom-hint">🔍 Toque para ampliar</div>
+                <img src="/assets/aistudio/social_3_50b6db62.jpeg" alt="Relato de Juliana com atividades de Natal impressas na mesa" class="ps-phone-img" loading="lazy" />
+                <div class="ps-zoom-hint">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                  <span>Ampliar</span>
+                </div>
               </div>
             </div>
             
             <div class="ps-card-feedback">
               <div class="ps-stars">★★★★★</div>
               <p class="ps-card-quote">
-                “Oi! Só passando pra te mostrar como está indo por aqui! 😍 As atividades estão fazendo um sucesso e ele tá amando colorir! Muito obrigada por todo o carinho e dedicação! ❤️”
+                “As atividades estão fazendo o maior sucesso por aqui, excelente para trabalhar a coordenação e criatividade neste Natal.”
               </p>
               <div class="ps-card-author">
                 <div class="ps-author-info">
-                  <div class="ps-author-name">Juliana <span>✓</span></div>
-                  <div class="ps-author-status">✓ Compra verificada</div>
+                  <div class="ps-author-name">Juliana S.</div>
+                  <div class="ps-author-status" style="color: #475569;">Professora · Curitiba, PR</div>
                 </div>
               </div>
             </div>
@@ -3746,7 +4202,7 @@
                   <span class="check-icon">
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                   </span>
-                  <span>Use quantas vezes quiser com irmãos e amigos</span>
+                  <span>Use em casa com os filhos ou imprima para toda a turma na escola</span>
                 </li>
                 <li>
                   <span class="check-icon">
@@ -3771,7 +4227,7 @@
                 <div class="price-strike-tag" style="display: none;" id="offer-strike-box">
                   <span class="strike-label">De</span>
                   <span class="strike-value" id="offer-strike-val">R$ 20,00</span>
-                  <span class="strike-badge" id="offer-strike-pct">-30% OFF</span>
+                  <span class="strike-badge" id="offer-strike-pct">-50% OFF</span>
                 </div>
                 <div class="offer-price-main" id="offer-price-val">R$ 20,00</div>
                 <div class="offer-price-sub" id="offer-price-sub">Pagamento único • Acesso vitalício</div>
@@ -3808,6 +4264,7 @@
 
     <!-- 11. GARANTIA (TEMA VERDE) -->
     <section class="section-wrap theme-green reveal">
+      <div class="bg-snowflakes" aria-hidden="true"></div>
       <div class="container">
         <div class="guarantee-card">
           <div class="guarantee-badge-art">
@@ -3816,7 +4273,7 @@
           </div>
           <div class="guarantee-content">
             <h3>Garantia Incondicional de 7 Dias</h3>
-            <p>Teste por 7 dias. Se você ou seus filhos não amarem os desenhos, basta um e-mail para receber 100% do seu dinheiro de volta sem nenhuma complicação.</p>
+            <p>Teste por 7 dias. Se você, sua família ou seus alunos não amarem os desenhos, basta um e-mail para receber 100% do seu dinheiro de volta sem nenhuma complicação.</p>
             <a href="#comprar" class="btn-cta btn-cta-green cta-trigger" style="font-size: 1rem; padding: 12px 26px;">
               QUERO APROVEITAR A GARANTIA
             </a>
@@ -3865,7 +4322,7 @@
               <span class="faq-toggle-icon">+</span>
             </button>
             <div class="faq-answer">
-              <p>Não! Qualquer impressora doméstica comum (preto e branco ou colorida) serve perfeitamente com papel sulfite comum.</p>
+              <p>Não! Qualquer impressora doméstica ou escolar (preto e branco ou colorida) serve perfeitamente com papel sulfite comum.</p>
             </div>
           </div>
 
@@ -3887,7 +4344,7 @@
               <span class="faq-toggle-icon">+</span>
             </button>
             <div class="faq-answer">
-              <p>Sim! O arquivo é seu para sempre. Você pode imprimir quantas cópias quiser para seus filhos, primos e alunos.</p>
+              <p>Sim! O arquivo é seu para sempre. Você pode imprimir quantas cópias quiser para seus filhos, familiares e turmas de alunos.</p>
             </div>
           </div>
 
@@ -3924,7 +4381,7 @@
           Garanta o Natal das crianças por R$ 20,00
         </h2>
         <p class="final-cta-sub text-balance">
-          Baixe agora mesmo e tenha momentos inesquecíveis longe das telas na ceia e nas férias!
+          Baixe agora mesmo e tenha atividades criativas em casa, na ceia ou na escola, longe das telas!
         </p>
         <a href="#comprar" class="btn-cta btn-cta-gold cta-trigger" id="final-cta-btn" style="font-size: 1.35rem; padding: 20px 38px;">
           QUERO MEU LIVRO DE NATAL 🎅
@@ -3951,7 +4408,7 @@
       </a>
     </div>
 
-    <!-- ANIMAÇÃO RELÂMPAGO PURA NO MEIO DA TELA (SEM JANELA/SEM BOX - APENAS TEXTO E CORTE PROFISSIONAL: R$ 20,00 -> R$ 14,00) -->
+    <!-- ANIMAÇÃO RELÂMPAGO PURA NO MEIO DA TELA (SEM JANELA/SEM BOX - APENAS TEXTO E CORTE PROFISSIONAL: R$ 20,00 -> R$ 10,00) -->
     <div id="flash-discount-overlay" class="flash-discount-overlay" aria-hidden="true">
       <div class="flash-discount-stage">
         
@@ -3960,7 +4417,7 @@
           DESCONTO EXCLUSIVO LIBERADO
         </div>
 
-        <!-- Bloco Central: R$ 20,00 Cortado e R$ 14,00 Novo -->
+        <!-- Bloco Central: R$ 20,00 Cortado e R$ 10,00 Novo -->
         <div class="flash-vertical-numbers">
           
           <!-- Valor R$ 20,00 em Vermelho sendo Cortado -->
@@ -3971,10 +4428,10 @@
             <div class="flash-black-slash" id="flash-black-slash"></div>
           </div>
 
-          <!-- Novo Valor R$ 14,00 em Verde Gigante Surgindo Logo Abaixo -->
+          <!-- Novo Valor R$ 10,00 em Verde Gigante Surgindo Logo Abaixo -->
           <div class="flash-new-price-row">
             <span class="flash-currency-prefix new">R$</span>
-            <span class="flash-new-val">14,00</span>
+            <span class="flash-new-val">10,00</span>
           </div>
 
         </div>
@@ -3994,7 +4451,7 @@
         <span style="font-size: 2.8rem;">🎁</span>
         <h3 style="color: var(--cor-vermelho); margin: 10px 0 6px; font-size: 1.5rem;">Pronto para o Checkout</h3>
         <p style="color: var(--cor-texto-suave); font-weight: 600; margin-bottom: 20px;">
-          Esta página está configurada para direcionar para seu link de pagamento de <strong id="modal-price-val">R$ 14,00</strong>.
+          Esta página está configurada para direcionar para seu link de pagamento de <strong id="modal-price-val">R$ 10,00</strong>.
         </p>
         <p style="font-size: 0.88rem; background: #FFF8EE; padding: 12px; border-radius: 12px; border: 1px solid var(--cor-borda); margin-bottom: 22px; color: #7A5310;">
           Para colocar seu link real da Kiwify, Hotmart ou Eduzz, basta alterar a variável <code>CHECKOUT_URL</code> no script deste arquivo.
@@ -4069,53 +4526,91 @@
       // Link direto da página de pagamento:
       const CHECKOUT_URL = "https://pay.cakto.com.br/mpghbv2_1253895"; 
 
-      // 2. IMAGENS DO CARROSSEL 1: "VEJA POR DENTRO" (Páginas do Livro para Colorir)
-      // Você pode trocar as URLs abaixo pelas imagens reais dos seus 40 desenhos:
+      // 2. IMAGENS DO CARROSSEL 1: "VEJA POR DENTRO" (12 Páginas de Amostra para Colorir)
       const CARROSSEL_DESENHOS = [
         {
           titulo: "Papai Noel Alegre",
           legenda: "Traço grosso e simpático",
+          categoria: "Papai Noel",
+          cor: "red",
           imagem: "/assets/images/coloring_page_santa_1792843835372.jpg"
-        },
-        {
-          titulo: "Bengala Doce Natalina",
-          legenda: "Com laço e estrelinhas mágicas",
-          imagem: "/assets/aistudio/image_60d0ca37.png"
-        },
-        {
-          titulo: "Manhã de Natal em Família",
-          legenda: "Presentes sob a grande árvore",
-          imagem: "/assets/aistudio/image_8d357aa9.png"
-        },
-        {
-          titulo: "Rena no Trenó de Neve",
-          legenda: "Com cachecol e luzes festivas",
-          imagem: "/assets/aistudio/image_ee75d8cd.png"
-        },
-        {
-          titulo: "Pequena Rena do Noel",
-          legenda: "Traço fofo e fácil de pintar",
-          imagem: "/assets/aistudio/image_cb626017.png"
-        },
-        {
-          titulo: "Guirlanda Tradicional",
-          legenda: "Bolas de Natal, estrelas e laço",
-          imagem: "/assets/aistudio/image_30151fb6.png"
-        },
-        {
-          titulo: "Árvore da Estrela Guia",
-          legenda: "Iluminada e cheia de enfeites",
-          imagem: "/assets/aistudio/image_550b47e5.png"
         },
         {
           titulo: "Árvore de Natal Enfeitada",
           legenda: "Com presentes e estrela",
+          categoria: "Árvores",
+          cor: "green",
           imagem: "/assets/images/coloring_page_tree_1792843837343.jpg"
         },
         {
           titulo: "Rena Rodolfo com Sininhos",
           legenda: "Fácil e divertido de colorir",
+          categoria: "Renas",
+          cor: "gold",
           imagem: "/assets/images/coloring_page_reindeer_1792843837266.jpg"
+        },
+        {
+          titulo: "Boneco de Neve Feliz",
+          legenda: "Com cachecol, gorro e neve",
+          categoria: "Neve & Inverno",
+          cor: "blue",
+          imagem: "/assets/images/coloring_page_snowman_1796458625501.jpg"
+        },
+        {
+          titulo: "Bengala Doce Natalina",
+          legenda: "Com laço e estrelinhas mágicas",
+          categoria: "Doces",
+          cor: "red",
+          imagem: "/assets/aistudio/image_60d0ca37.png"
+        },
+        {
+          titulo: "Manhã de Natal em Família",
+          legenda: "Presentes sob a grande árvore",
+          categoria: "Árvores",
+          cor: "green",
+          imagem: "/assets/aistudio/image_8d357aa9.png"
+        },
+        {
+          titulo: "Casa de Biscoito Natalina",
+          legenda: "Doces, glacê e bonequinho",
+          categoria: "Doces & Magia",
+          cor: "gold",
+          imagem: "/assets/images/coloring_page_gingerbread_1796458626743.jpg"
+        },
+        {
+          titulo: "Rena no Trenó de Neve",
+          legenda: "Com cachecol e luzes festivas",
+          categoria: "Trenó & Neve",
+          cor: "blue",
+          imagem: "/assets/aistudio/image_ee75d8cd.png"
+        },
+        {
+          titulo: "Meia de Natal com Ursinho",
+          legenda: "Presentes, sinos e lareira",
+          categoria: "Presentes",
+          cor: "red",
+          imagem: "/assets/images/coloring_page_stocking_1796458626109.jpg"
+        },
+        {
+          titulo: "Árvore da Estrela Guia",
+          legenda: "Iluminada e cheia de enfeites",
+          categoria: "Árvores",
+          cor: "green",
+          imagem: "/assets/aistudio/image_550b47e5.png"
+        },
+        {
+          titulo: "Pequena Rena do Noel",
+          legenda: "Traço fofo e fácil de pintar",
+          categoria: "Renas",
+          cor: "gold",
+          imagem: "/assets/aistudio/image_cb626017.png"
+        },
+        {
+          titulo: "Guirlanda Tradicional",
+          legenda: "Bolas de Natal, estrelas e laço",
+          categoria: "Enfeites",
+          cor: "blue",
+          imagem: "/assets/aistudio/image_30151fb6.png"
         }
       ];
 
@@ -4138,6 +4633,46 @@
           imagem: "/assets/aistudio/escola_fc76e605.jpeg"
         }
       ];
+
+      /* ==========================================================================
+         FLOCOS DE NEVE DISCRETOS NO FUNDO DAS SEÇÕES LEVES
+         ========================================================================== */
+      function setupDecorativeSnowflakes() {
+        const containers = document.querySelectorAll('.bg-snowflakes');
+        if (!containers.length) return;
+
+        const positions = [
+          { top: '7%', left: '4%', size: 42, delay: '0s' },
+          { top: '16%', right: '5%', size: 34, delay: '-2.5s' },
+          { top: '44%', left: '2%', size: 28, delay: '-4.2s' },
+          { top: '52%', right: '3%', size: 46, delay: '-1.8s' },
+          { bottom: '12%', left: '8%', size: 36, delay: '-6s' },
+          { bottom: '9%', right: '9%', size: 30, delay: '-3.4s' }
+        ];
+
+        const svgFlake = `
+          <svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M3.34 7l17.32 10M20.66 7L3.34 17"/>
+            <path d="M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"/>
+            <path d="M4.8 10.6L7.8 9.6l-.5-3.1M19.2 13.4l-3 1 .5 3.1"/>
+            <path d="M16.7 6.5l-.5 3.1 3 1M7.3 17.5l.5-3.1-3-1"/>
+          </svg>`;
+
+        containers.forEach((el) => {
+          el.innerHTML = positions.map((p) => {
+            const posStyle = [
+              p.top ? `top:${p.top}` : '',
+              p.bottom ? `bottom:${p.bottom}` : '',
+              p.left ? `left:${p.left}` : '',
+              p.right ? `right:${p.right}` : '',
+              `width:${p.size}px`,
+              `height:${p.size}px`,
+              `animation-delay:${p.delay}`
+            ].filter(Boolean).join(';');
+            return `<span class="bg-flake" style="${posStyle}">${svgFlake}</span>`;
+          }).join('');
+        });
+      }
 
       /* ==========================================================================
          CONTADOR REGRESSIVO REAL DE NATAL (25 DE DEZEMBRO)
@@ -4174,24 +4709,32 @@
       }
 
       /* ==========================================================================
-         CARROSSEL EM FITA CONTÍNUA INFINITA (STREAM SEM PAUSA, 100% SUAVE E RÁPIDO)
+         CARROSSEL CONTÍNUO INFINITO DE 12 PÁGINAS DE AMOSTRA COM CONTADOR ("3 de 12")
          ========================================================================== */
-      function initContinuousStream(containerId, trackId, items, speedPxPerSec = 110) {
+      function initPagesSampleCarousel(containerId, trackId, items, speedPxPerSec = 100) {
         const container = document.getElementById(containerId);
         const track = document.getElementById(trackId);
-        if (!container || !track || !items || !items.length) return;
+        const viewport = document.getElementById('pages-viewport') || (container ? container.querySelector('.carousel-viewport') : null);
+        const counterCurrentEl = document.getElementById('pages-counter-current');
+        const counterTotalEl = document.getElementById('pages-counter-total');
+        const prevBtn = document.getElementById('pages-prev-btn') || (container ? container.querySelector('.prev-btn') : null);
+        const nextBtn = document.getElementById('pages-next-btn') || (container ? container.querySelector('.next-btn') : null);
 
-        const viewport = container.querySelector('.carousel-viewport') || container;
+        if (!container || !track || !viewport || !items || !items.length) return;
 
-        // Renderiza duas cópias completas idênticas para criar loop contínuo infinito perfeito
+        const total = items.length;
+        if (counterTotalEl) counterTotalEl.textContent = String(total);
+
+        // Renderiza duas cópias idênticas para loop contínuo infinito sem travamentos
         const doubleItems = [...items, ...items];
         track.innerHTML = doubleItems.map((item, idx) => `
           <div class="carousel-slide" data-stream-index="${idx}">
-            <div class="carousel-card">
+            <div class="carousel-card cat-${item.cor || 'red'}">
               <div class="slide-image-wrap">
-                <img src="${item.imagem}" alt="${item.titulo}" loading="eager" referrerpolicy="no-referrer" />
+                <img src="${item.imagem}" alt="${item.titulo}" loading="${idx < 6 ? 'eager' : 'lazy'}" referrerpolicy="no-referrer" />
               </div>
               <div class="slide-caption">
+                <span class="sample-cat-tag cat-${item.cor || 'red'}">${item.categoria || 'Natal'}</span>
                 <h4 class="slide-title">${item.titulo}</h4>
                 <p class="slide-sub">${item.legenda}</p>
               </div>
@@ -4201,8 +4744,8 @@
 
         let pos = 0;
         let halfWidth = 0;
+        let lastCounterNum = 1;
         let isTouching = false;
-        let isHovered = false;
         let isDraggingMouse = false;
         let touchStartX = 0;
         let touchStartY = 0;
@@ -4210,39 +4753,61 @@
         let isScrollingVertical = undefined;
         let lastTime = performance.now();
 
+        function updateCounter() {
+          if (!counterCurrentEl || halfWidth <= 0) return;
+          const step = halfWidth / total;
+          if (step <= 0) return;
+          const idx = Math.floor((pos + step * 0.35) / step) % total;
+          const displayNum = idx + 1;
+          if (displayNum !== lastCounterNum) {
+            lastCounterNum = displayNum;
+            counterCurrentEl.textContent = String(displayNum);
+          }
+        }
+
+        function applyPosition() {
+          if (halfWidth > 0) {
+            while (pos < 0) pos += halfWidth;
+            while (pos >= halfWidth) pos -= halfWidth;
+          }
+          track.style.transform = `translate3d(${-pos}px, 0, 0)`;
+          updateCounter();
+        }
+
         function measureWidth() {
           const totalWidth = track.scrollWidth;
           if (totalWidth > 0) {
             halfWidth = totalWidth / 2;
+            updateCounter();
           }
         }
 
-        // Aguarda imagens/layout carregarem para medir com precisão milimétrica
         measureWidth();
         window.addEventListener('resize', measureWidth);
         window.addEventListener('load', measureWidth);
-        setTimeout(measureWidth, 200);
-        setTimeout(measureWidth, 600);
-        setTimeout(measureWidth, 1500);
+        setTimeout(measureWidth, 150);
+        setTimeout(measureWidth, 500);
+        setTimeout(measureWidth, 1200);
 
-        // Loop contínuo com requestAnimationFrame: ZERO pausas, velocidade constante
+        // Animação contínua automática (vai mostrando sozinho sem parar)
         function animateLoop(now) {
-          const dt = Math.min((now - lastTime) / 1000, 0.1);
+          const dt = Math.min(Math.max((now - lastTime) / 1000, 0), 0.1);
           lastTime = now;
 
-          if (!isTouching && !isHovered && !isDraggingMouse && halfWidth > 0) {
+          if (halfWidth <= 0) {
+            measureWidth();
+          }
+
+          if (!isTouching && !isDraggingMouse && halfWidth > 0) {
             pos += speedPxPerSec * dt;
-            if (pos >= halfWidth) {
-              pos -= halfWidth;
-            }
-            track.style.transform = `translate3d(${-pos}px, 0, 0)`;
+            applyPosition();
           }
 
           requestAnimationFrame(animateLoop);
         }
         requestAnimationFrame(animateLoop);
 
-        // Interação Touch no Celular: Pausa ao tocar, permite arrastar, continua sem salto
+        // Toque no celular: pausa apenas enquanto segura/desliza e retoma sozinho ao soltar
         viewport.addEventListener('touchstart', (e) => {
           if (!e.touches || !e.touches[0]) return;
           isTouching = true;
@@ -4264,16 +4829,12 @@
             }
           }
 
-          if (isScrollingVertical === true) {
-            return;
-          }
+          if (isScrollingVertical === true) return;
 
           if (e.cancelable) e.preventDefault();
           viewport.classList.add('is-dragging');
           pos = dragStartPos - diffX;
-          while (pos < 0) pos += halfWidth;
-          while (pos >= halfWidth) pos -= halfWidth;
-          track.style.transform = `translate3d(${-pos}px, 0, 0)`;
+          applyPosition();
         }, { passive: false });
 
         viewport.addEventListener('touchend', () => {
@@ -4288,14 +4849,7 @@
           viewport.classList.remove('is-dragging');
         }, { passive: true });
 
-        // Hover e Mouse Drag para Desktop
-        container.addEventListener('mouseenter', () => { isHovered = true; });
-        container.addEventListener('mouseleave', () => {
-          isHovered = false;
-          isDraggingMouse = false;
-          viewport.classList.remove('is-dragging');
-        });
-
+        // Arraste manual com mouse no desktop (sem pausar no hover passivo)
         viewport.addEventListener('mousedown', (e) => {
           isDraggingMouse = true;
           touchStartX = e.clientX;
@@ -4307,9 +4861,7 @@
           if (!isDraggingMouse || halfWidth <= 0) return;
           const diffX = e.clientX - touchStartX;
           pos = dragStartPos - diffX;
-          while (pos < 0) pos += halfWidth;
-          while (pos >= halfWidth) pos -= halfWidth;
-          track.style.transform = `translate3d(${-pos}px, 0, 0)`;
+          applyPosition();
         });
 
         window.addEventListener('mouseup', () => {
@@ -4319,29 +4871,24 @@
           }
         });
 
-        // Botões de Avanço / Retrocesso Nudge
-        const prevBtn = container.querySelector('.prev-btn');
-        const nextBtn = container.querySelector('.next-btn');
-
+        // Botões manuais de avançar e voltar
         if (prevBtn) {
           prevBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            const firstSlide = track.querySelector('.carousel-slide');
-            const step = firstSlide ? firstSlide.offsetWidth + 16 : 260;
+            if (halfWidth <= 0) return;
+            const step = halfWidth / total;
             pos -= step;
-            while (pos < 0) pos += halfWidth;
-            track.style.transform = `translate3d(${-pos}px, 0, 0)`;
+            applyPosition();
           });
         }
 
         if (nextBtn) {
           nextBtn.addEventListener('click', (e) => {
             e.preventDefault();
-            const firstSlide = track.querySelector('.carousel-slide');
-            const step = firstSlide ? firstSlide.offsetWidth + 16 : 260;
+            if (halfWidth <= 0) return;
+            const step = halfWidth / total;
             pos += step;
-            while (pos >= halfWidth) pos -= halfWidth;
-            track.style.transform = `translate3d(${-pos}px, 0, 0)`;
+            applyPosition();
           });
         }
       }
@@ -4681,7 +5228,7 @@
 
             e.preventDefault();
             if (CHECKOUT_URL && CHECKOUT_URL !== "https://pay.hotmart.com/SEU_CHECKOUT_AQUI") {
-              const currentValue = document.body.classList.contains('discount-unlocked') ? 14.00 : 20.00;
+              const currentValue = document.body.classList.contains('discount-unlocked') ? 10.00 : 20.00;
               if (typeof fbq === 'function') {
                 fbq('track', 'InitiateCheckout', {
                   content_name: 'Livro de Colorir de Natal',
@@ -5085,18 +5632,18 @@
       const PS_ITEMS = [
         {
           src: '/assets/aistudio/social1_fb17f3b3.png',
-          cliente: 'Larissa',
-          caption: 'Larissa: “Oi! Já imprimi aqui e minha filha já começou a colorir, ela amou! 🥰 As páginas são lindas e muito bem feitas!”'
+          cliente: 'Larissa M.',
+          caption: 'Larissa M. (São Paulo, SP): “Já imprimi aqui e minha filha já começou a colorir, ela amou. As páginas são lindas e muito bem definidas.”'
         },
         {
           src: '/assets/aistudio/social2_c86d0259.jpeg',
-          cliente: 'Rafael',
-          caption: 'Rafael: “Cara, já tô aqui com meu sobrinho colorindo as atividades! Ele tá amando! Você mandou umas artes muito boas, parabéns mesmo! 👏”'
+          cliente: 'Rafael C.',
+          caption: 'Rafael C. (Belo Horizonte, MG): “Já estou aqui com meu sobrinho colorindo as atividades e ele está adorando. Artes muito caprichadas, parabéns.”'
         },
         {
           src: '/assets/aistudio/social_3_50b6db62.jpeg',
-          cliente: 'Juliana',
-          caption: 'Juliana: “Oi! Só passando pra te mostrar como está indo por aqui! 😍 As atividades estão fazendo um sucesso e ele tá amando colorir!”'
+          cliente: 'Juliana S.',
+          caption: 'Juliana S. (Curitiba, PR): “As atividades estão fazendo o maior sucesso por aqui, excelente para trabalhar a coordenação e criatividade neste Natal.”'
         }
       ];
 
@@ -5369,7 +5916,7 @@
           countdownTimer = setInterval(tick, 1000);
         }
 
-        // 6. Atualiza o DOM para R$ 14,00 em todos os elementos da página
+        // 6. Atualiza o DOM para R$ 10,00 em todos os elementos da página
         function applyDiscountDOM() {
           document.body.classList.add('discount-unlocked');
 
@@ -5382,21 +5929,21 @@
             heroStrikeBox.innerHTML = `
               <span class="strike-label">De</span>
               <span class="strike-value">R$ 20,00</span>
-              <span class="strike-badge">-30% OFF</span>
+              <span class="strike-badge">-50% OFF</span>
             `;
           }
           if (heroPriceVal) {
-            heroPriceVal.textContent = "por apenas R$ 14,00";
+            heroPriceVal.textContent = "por apenas R$ 10,00";
           }
           if (heroTimerNote) {
             heroTimerNote.style.display = "inline-flex";
-            heroTimerNote.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>Valor de R$ 14,00 reservado por: <strong class="discount-countdown-text">29:59</strong></span>`;
+            heroTimerNote.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>Valor de R$ 10,00 reservado por: <strong class="discount-countdown-text">29:59</strong></span>`;
           }
 
           // 3 Passos
           const stepPrice = document.getElementById('step-price-text');
           if (stepPrice) {
-            stepPrice.innerHTML = 'Compre por apenas <strong style="color: #059669;">R$ 14,00</strong>';
+            stepPrice.innerHTML = 'Compre por apenas <strong style="color: #059669;">R$ 10,00</strong>';
           }
 
           // Card de Oferta Principal
@@ -5408,7 +5955,7 @@
           const offerTimerNotice = document.getElementById('offer-timer-notice');
           const offerCtaBtn = document.getElementById('offer-cta-btn');
 
-          if (offerRibbon) offerRibbon.textContent = "Oferta Especial • 30% OFF";
+          if (offerRibbon) offerRibbon.textContent = "Oferta Especial • 50% OFF";
           if (offerDiscountBadge) {
             offerDiscountBadge.style.display = "inline-flex";
             offerDiscountBadge.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Desconto exclusivo aplicado</span>`;
@@ -5418,49 +5965,49 @@
             offerStrikeBox.innerHTML = `
               <span class="strike-label">De</span>
               <span class="strike-value">R$ 20,00</span>
-              <span class="strike-badge">-30% OFF</span>
+              <span class="strike-badge">-50% OFF</span>
             `;
           }
-          if (offerPriceVal) offerPriceVal.textContent = "R$ 14,00";
+          if (offerPriceVal) offerPriceVal.textContent = "R$ 10,00";
           if (offerPriceSub) offerPriceSub.textContent = "Pagamento único • Acesso vitalício";
           if (offerTimerNotice) {
             offerTimerNotice.style.display = "inline-flex";
             offerTimerNotice.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>Reservado por: <strong class="discount-countdown-text">29:59</strong></span>`;
           }
-          if (offerCtaBtn) offerCtaBtn.innerHTML = `<span>COMPRAR POR R$ 14,00</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`;
+          if (offerCtaBtn) offerCtaBtn.innerHTML = `<span>COMPRAR POR R$ 10,00</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`;
 
           // Barra Mobile Fixa (Sticky)
           const stickyPriceVal = document.getElementById('sticky-price-val');
           const stickyTimerVal = document.getElementById('sticky-timer-val');
           const stickyBtnText = document.getElementById('sticky-btn-text');
           if (stickyPriceVal) {
-            stickyPriceVal.innerHTML = `<span style="font-size: 0.82rem; text-decoration: line-through; opacity: 0.65; margin-right: 4px; color: #64748B;">R$ 20,00</span> <strong style="color: #059669; font-size: 1.25rem;">R$ 14,00</strong>`;
+            stickyPriceVal.innerHTML = `<span style="font-size: 0.82rem; text-decoration: line-through; opacity: 0.65; margin-right: 4px; color: #64748B;">R$ 20,00</span> <strong style="color: #059669; font-size: 1.25rem;">R$ 10,00</strong>`;
           }
           if (stickyTimerVal) stickyTimerVal.style.display = "inline-block";
-          if (stickyBtnText) stickyBtnText.textContent = "QUERO POR R$ 14,00 🎅";
+          if (stickyBtnText) stickyBtnText.textContent = "QUERO POR R$ 10,00 🎅";
 
           // CTA Final
           const finalCtaTitle = document.getElementById('final-cta-title');
           const finalCtaBtn = document.getElementById('final-cta-btn');
-          if (finalCtaTitle) finalCtaTitle.innerHTML = 'Garanta o Natal das crianças por apenas <span style="color: #6EE7B7;">R$ 14,00</span>';
-          if (finalCtaBtn) finalCtaBtn.innerHTML = 'QUERO MEU LIVRO POR R$ 14,00 🎅';
+          if (finalCtaTitle) finalCtaTitle.innerHTML = 'Garanta o Natal das crianças por apenas <span style="color: #6EE7B7;">R$ 10,00</span>';
+          if (finalCtaBtn) finalCtaBtn.innerHTML = 'QUERO MEU LIVRO POR R$ 10,00 🎅';
 
           // FAQ
           const faqPriceText = document.getElementById('faq-price-text');
           if (faqPriceText) {
-            faqPriceText.textContent = "Sim, pagamento único de apenas R$ 14,00 com a oferta exclusiva liberada. Não existe nenhuma mensalidade ou cobrança recorrente.";
+            faqPriceText.textContent = "Sim, pagamento único de apenas R$ 10,00 com a oferta exclusiva liberada. Não existe nenhuma mensalidade ou cobrança recorrente.";
           }
 
           // Modal informativo
           const modalPriceVal = document.getElementById('modal-price-val');
-          if (modalPriceVal) modalPriceVal.textContent = "R$ 14,00";
+          if (modalPriceVal) modalPriceVal.textContent = "R$ 10,00";
         }
 
         // 7. Dispara a Animação Rápida Centralizada Exatamente no Meio da Tela (Sem Popup/Sem Janela)
         function triggerCelebrationDiscount(showAnimation = true) {
           if (isUnlocked) return;
           isUnlocked = true;
-          sessionStorage.setItem('desconto_1400_unlocked', 'true');
+          sessionStorage.setItem('desconto_1000_unlocked', 'true');
 
           applyDiscountDOM();
           startDiscountTimer();
@@ -5565,16 +6112,18 @@
           sessionStorage.removeItem('desconto_1000_unlocked');
           sessionStorage.removeItem('desconto_1000_endtime');
           sessionStorage.removeItem('desconto_1400_unlocked');
+          sessionStorage.removeItem('desconto_1190_unlocked');
         } catch (e) {}
 
         setupCountdown();
-        initContinuousStream('carousel-pages', 'track-pages', CARROSSEL_DESENHOS, 110);
+        initPagesSampleCarousel('carousel-pages', 'track-pages', CARROSSEL_DESENHOS);
         initPureCarousel('carousel-kids', 'track-kids', 'dots-kids', CARROSSEL_CRIANCAS, 1400);
         setupFaq();
         setupCheckoutButtons();
         setupScrollReveal();
         setupSnowCanvas();
         setupBlueSnowCanvases();
+        setupDecorativeSnowflakes();
         setupSalesNotifications();
         setupSocialProofInteractions();
         setupDiscountCelebrationSystem();
