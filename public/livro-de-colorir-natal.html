@@ -242,7 +242,7 @@
       }
 
       .hero-copy-block {
-        max-width: 640px;
+        max-width: 660px;
         margin: 12px auto 24px;
         display: flex;
         flex-direction: column;
@@ -252,33 +252,55 @@
 
       .hero-lead-question {
         font-family: var(--fonte-titulo);
-        font-size: clamp(1.38rem, 3.6vw, 1.92rem);
+        font-size: clamp(1.28rem, 3.3vw, 1.76rem);
         font-weight: 600;
         color: #1E293B;
-        line-height: 1.32;
-        max-width: 640px;
+        line-height: 1.48;
+        max-width: 660px;
         margin: 0;
         text-wrap: balance;
       }
 
-      .hero-subcopy {
+      .hero-highlight-300 {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
         font-family: var(--fonte-titulo);
-        font-size: clamp(1.16rem, 2.8vw, 1.44rem);
-        font-weight: 600;
-        color: #D97706;
-        line-height: 1.38;
-        max-width: 600px;
-        margin: 0;
-        text-wrap: balance;
-        text-shadow: 0 1px 1px rgba(146, 64, 14, 0.1);
+        font-size: 1.08em;
+        font-weight: 700;
+        line-height: 1.05;
+        color: #FFFFFF;
+        background: linear-gradient(135deg, #047857 0%, #059669 55%, #10B981 100%);
+        padding: 4px 13px;
+        border-radius: 10px;
+        border: 1.5px solid #FBBF24;
+        box-shadow: 0 4px 12px rgba(5, 150, 105, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+        vertical-align: baseline;
+        margin: 0 3px;
+        overflow: hidden;
+      }
+
+      .hero-highlight-300::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -130%;
+        width: 55%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+        transform: skewX(-20deg);
+        animation: badgeSheen 3.8s ease-in-out infinite;
       }
 
       .hero-pdf-line {
-        font-size: clamp(0.94rem, 2.2vw, 1.04rem);
-        font-weight: 800;
-        color: #065F46;
+        font-size: clamp(0.98rem, 2.2vw, 1.1rem);
+        font-weight: 700;
+        color: #334155;
         margin: 2px 0 0;
-        line-height: 1.4;
+        line-height: 1.45;
       }
 
       @media (max-width: 480px) {
@@ -3544,18 +3566,14 @@
           Livro de Colorir de Natal
         </h1>
 
-        <!-- Bloco direto e escaneável de apresentação -->
+        <!-- Bloco direto e escaneável de apresentação (apenas 1 headline) -->
         <div class="hero-copy-block">
           <p class="hero-lead-question">
-            Que tal trocar um pouquinho das telas por diversão e criatividade neste Natal? 🎄
-          </p>
-
-          <p class="hero-subcopy">
-            Uma coleção especial para as crianças aproveitarem o tempo livre com atividades criativas e divertidas!
+            🎄 <span class="hero-highlight-300">+300</span> desenhos de Natal para divertir as crianças longe das telas!
           </p>
 
           <p class="hero-pdf-line">
-            Ideal para mães e professoras!
+            PDF para baixar e imprimir em casa.
           </p>
         </div>
 
