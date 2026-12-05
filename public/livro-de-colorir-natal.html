@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Livro de Colorir de Natal - Mais de 300 Desenhos para Imprimir por R$ 10,00</title>
-    <meta name="description" content="Livro de colorir de Natal em PDF para imprimir. Mais de 300 desenhos para entreter as crianças na ceia e nas férias por apenas R$ 10,00. Acesso imediato!" />
-    <meta property="og:title" content="Livro de Colorir de Natal - +300 Desenhos por R$ 10,00" />
+    <title>Livro de Colorir de Natal - Mais de 300 Desenhos para Imprimir por R$ 14,00</title>
+    <meta name="description" content="Livro de colorir de Natal em PDF para imprimir. Mais de 300 desenhos para entreter as crianças na ceia e nas férias por apenas R$ 14,00. Acesso imediato!" />
+    <meta property="og:title" content="Livro de Colorir de Natal - +300 Desenhos por R$ 14,00" />
     <meta property="og:description" content="Baixe, imprima e divirta as crianças na ceia de Natal e nas férias com mais de 300 desenhos encantadores." />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#D62828" />
@@ -353,7 +353,12 @@
         justify-content: center;
       }
 
-      /* Tag de Preço Anterior Estilizada e 100% Legível */
+      body.discount-unlocked .hero-price-wrap {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      /* Tag de Preço Anterior Limpa e Profissional */
       .price-strike-tag {
         display: inline-flex;
         align-items: center;
@@ -361,48 +366,44 @@
         max-width: 100%;
         flex-wrap: wrap;
         justify-content: center;
-        background: #FFF1F2;
-        border: 1.5px solid #FECDD3;
-        padding: 5px 12px 5px 10px;
-        border-radius: 9999px;
-        box-shadow: 0 2px 6px rgba(225, 29, 72, 0.08);
+        background: transparent;
+        border: none;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
         vertical-align: middle;
-        transition: transform 0.2s ease;
-      }
-
-      .price-strike-tag:hover {
-        transform: scale(1.03);
       }
 
       .price-strike-tag .strike-label {
-        font-size: 0.74rem;
-        font-weight: 800;
-        letter-spacing: 0.5px;
-        color: #991B1B;
+        font-size: 0.85rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #64748B;
         text-transform: uppercase;
       }
 
       .price-strike-tag .strike-value {
         font-size: 1.15rem;
         font-weight: 800;
-        color: #0F172A; /* Escuro e nítido para leitura perfeita */
+        color: #64748B;
         padding: 0 2px;
         display: inline-block;
         line-height: 1.2;
         text-decoration: line-through;
-        text-decoration-color: #E11D48;
-        text-decoration-thickness: 1.5px;
+        text-decoration-color: #DC2626;
+        text-decoration-thickness: 2px;
       }
 
       .price-strike-tag .strike-badge {
-        background: linear-gradient(135deg, #F43F5E 0%, #E11D48 100%);
+        background: #059669;
         color: #FFFFFF;
+        font-family: var(--fonte-corpo);
         font-size: 0.72rem;
-        font-weight: 900;
-        letter-spacing: 0.4px;
-        padding: 3px 8px;
-        border-radius: 9999px;
-        box-shadow: 0 2px 5px rgba(225, 29, 72, 0.28);
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        padding: 3px 9px;
+        border-radius: 6px;
+        box-shadow: 0 2px 6px rgba(5, 150, 105, 0.22);
         text-transform: uppercase;
       }
 
@@ -1201,58 +1202,59 @@
       }
 
       /* ==========================================================================
-         10. CARD DE OFERTA
+         10. CARD DE OFERTA (SPLIT ARCHITECTURAL LUXURY CARD)
          ========================================================================== */
       .offer-section {
-        padding: 60px 0;
+        padding: 64px 0;
       }
 
       .offer-card {
         background: #FFFFFF;
-        max-width: 700px;
+        max-width: 940px;
         margin: 0 auto;
-        border-radius: 32px;
-        border: 3.5px solid var(--cor-dourado);
-        box-shadow: 0 18px 45px rgba(245, 158, 11, 0.25), 0 10px 20px rgba(0, 0, 0, 0.06);
-        padding: 38px 24px;
-        text-align: center;
+        border-radius: 26px;
+        border: 1px solid rgba(185, 16, 36, 0.14);
+        box-shadow: 0 30px 70px -15px rgba(88, 10, 20, 0.2), 0 10px 26px -8px rgba(15, 23, 42, 0.08);
         position: relative;
+        overflow: hidden;
       }
 
-      @media (min-width: 768px) {
-        .offer-card {
-          padding: 48px 36px;
+      .offer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0;
+        align-items: stretch;
+      }
+
+      @media (min-width: 860px) {
+        .offer-grid {
+          grid-template-columns: 1.08fr 0.92fr;
         }
       }
 
-      .offer-ribbon {
-        position: absolute;
-        top: -18px;
-        left: 50%;
-        transform: translateX(-50%);
-        max-width: calc(100% - 24px);
-        background: linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #D97706 100%);
-        color: #451A03;
-        font-family: var(--fonte-titulo);
-        font-weight: 700;
-        font-size: clamp(0.8rem, 3.3vw, 1.08rem);
-        line-height: 1.2;
-        text-align: center;
-        padding: 7px 16px;
-        border-radius: 9999px;
-        box-shadow: 0 8px 20px rgba(245, 158, 11, 0.45);
-        white-space: normal;
-        border: 2px solid #FFFFFF;
+      .offer-left {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: left;
+        padding: 24px 20px 26px;
+        background: #FFFFFF;
+      }
+
+      @media (min-width: 860px) {
+        .offer-left {
+          padding: 36px 36px 38px 40px;
+        }
       }
 
       .offer-mockup-thumb {
-        max-width: 340px;
+        width: 100%;
         aspect-ratio: 16 / 9;
-        margin: 20px auto 16px;
-        border-radius: 18px;
+        margin: 0 0 22px;
+        border-radius: 16px;
         overflow: hidden;
-        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
-        border: 3px solid #FFF9EE;
+        box-shadow: 0 14px 32px -8px rgba(15, 23, 42, 0.18);
+        border: 1px solid #EFE4D6;
       }
 
       .offer-mockup-thumb img {
@@ -1262,46 +1264,132 @@
         display: block;
       }
 
+      .offer-title {
+        font-size: clamp(1.7rem, 3vw, 2.1rem);
+        color: #1A0D0E;
+        margin-bottom: 6px;
+        line-height: 1.15;
+      }
+
+      .offer-subtitle {
+        color: #475569;
+        font-weight: 600;
+        font-size: 0.98rem;
+        margin-bottom: 18px;
+      }
+
       .offer-checklist {
         list-style: none;
-        max-width: 480px;
-        margin: 20px auto 26px;
+        width: 100%;
+        margin: 0;
+        padding-top: 18px;
+        border-top: 1px solid #F1F5F9;
         text-align: left;
         display: flex;
         flex-direction: column;
-        gap: 10px;
-      }
-
-      .offer-checklist li {
-        font-weight: 700;
-        font-size: 1.05rem;
-        color: var(--cor-texto);
-        display: flex;
-        align-items: center;
         gap: 12px;
       }
 
+      .offer-checklist li {
+        font-weight: 600;
+        font-size: 0.97rem;
+        color: #1E293B;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        line-height: 1.35;
+      }
+
       .check-icon {
-        width: 24px;
-        height: 24px;
-        min-width: 24px;
-        background: var(--cor-verde);
-        color: #FFFFFF;
-        border-radius: 50%;
+        width: 22px;
+        height: 22px;
+        min-width: 22px;
+        background: #ECFDF5;
+        color: #059669;
+        border: 1px solid #A7F3D0;
+        border-radius: 6px;
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 0.85rem;
-        font-weight: 900;
-        box-shadow: 0 2px 6px rgba(5, 150, 105, 0.3);
+      }
+
+      .offer-right {
+        position: relative;
+        background: radial-gradient(circle at 90% 8%, rgba(251, 191, 36, 0.16) 0%, transparent 45%),
+                    linear-gradient(155deg, #A31122 0%, #780A18 58%, #540610 100%);
+        color: #FFFFFF;
+        padding: 30px 22px 26px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+      }
+
+      @media (min-width: 860px) {
+        .offer-right {
+          padding: 38px 34px 34px;
+        }
+      }
+
+      .offer-ribbon {
+        position: static;
+        transform: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        background: rgba(255, 255, 255, 0.1);
+        color: #FDE68A;
+        border: 1px solid rgba(253, 230, 138, 0.35);
+        font-family: var(--fonte-corpo);
+        font-weight: 800;
+        font-size: 0.74rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        line-height: 1.2;
+        padding: 6px 14px;
+        border-radius: 9999px;
+        box-shadow: none;
       }
 
       .offer-price-area {
-        background: linear-gradient(180deg, #FFFDF8 0%, #FFF8EA 100%);
-        border-radius: 20px;
-        padding: 18px;
-        border: 2px dashed #F59E0B;
-        margin-bottom: 24px;
+        width: 100%;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        padding: 4px 0;
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .offer-right .discount-flash-badge {
+        background: transparent;
+        border: none;
+        color: #86EFAC;
+        padding: 0;
+        font-size: 0.78rem;
+        letter-spacing: 0.06em;
+        margin-bottom: 0;
+      }
+
+      .offer-right .price-strike-tag .strike-label,
+      .offer-right .price-strike-tag .strike-value {
+        color: rgba(255, 240, 240, 0.72);
+      }
+
+      .offer-right .price-strike-tag .strike-value {
+        text-decoration-color: #FCA5A5;
+      }
+
+      .offer-right .price-strike-tag .strike-badge {
+        background: #FDE68A;
+        color: #451A03;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
       }
 
       .offer-price-strike {
@@ -1313,36 +1401,98 @@
 
       .offer-price-main {
         font-family: var(--fonte-titulo);
-        font-size: clamp(2.8rem, 8vw, 3.8rem);
-        color: var(--cor-vermelho);
+        font-size: clamp(3rem, 8vw, 3.85rem);
+        color: #FFFFFF;
         font-weight: 700;
         line-height: 1;
-        margin: 6px 0;
-        text-shadow: 0 2px 8px rgba(230, 25, 46, 0.18);
+        margin: 2px 0;
+        font-variant-numeric: tabular-nums;
+        letter-spacing: -0.02em;
+        text-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+      }
+
+      body.discount-unlocked .offer-price-main {
+        color: #FFFFFF;
       }
 
       .offer-price-sub {
-        font-size: 0.95rem;
-        font-weight: 800;
-        color: var(--cor-verde-escuro);
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: rgba(255, 245, 245, 0.86);
+      }
+
+      .offer-timer-notice,
+      .hero-timer-note {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        background: #FFF1F2;
+        border: 1px solid #FECDD3;
+        color: #9F1239;
+        border-radius: 6px;
+        padding: 5px 12px;
+        font-size: 0.82rem;
+        font-weight: 700;
+        margin-top: 2px;
+      }
+
+      .offer-right .offer-timer-notice {
+        background: rgba(0, 0, 0, 0.28);
+        border: 1px solid rgba(253, 230, 138, 0.26);
+        color: #FEF3C7;
+        border-radius: 8px;
+        padding: 6px 14px;
+        margin-top: 4px;
+      }
+
+      .hero-timer-note {
+        flex-basis: auto;
+      }
+
+      .offer-cta-btn {
+        width: 100%;
+        border-radius: 12px;
+        padding: 17px 24px;
+        font-size: 1.12rem;
+        letter-spacing: 0.02em;
+        color: #3B1502;
+        border: 1px solid rgba(255, 251, 235, 0.65);
+        background: linear-gradient(135deg, #FDE047 0%, #F59E0B 55%, #D97706 100%);
+        box-shadow: 0 14px 30px -6px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      }
+
+      .offer-cta-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 34px -6px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.75);
       }
 
       .security-seals-grid {
+        width: 100%;
         display: flex;
         align-items: center;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 16px;
-        margin-top: 20px;
-        font-size: 0.88rem;
-        color: var(--cor-texto-suave);
+        gap: 8px 14px;
+        padding-top: 16px;
+        margin-top: 2px;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        font-size: 0.78rem;
+        color: rgba(255, 242, 242, 0.86);
         font-weight: 700;
       }
 
       .security-seals-grid span {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
+        gap: 5px;
+        white-space: nowrap;
+      }
+
+      .offer-right .seal-icon-svg {
+        stroke: #FDE68A;
+        width: 14px;
+        height: 14px;
       }
 
       /* ==========================================================================
@@ -3014,21 +3164,23 @@
         color: #F87171;
       }
 
-      /* Badge de Oferta Relâmpago no Card */
+      /* Badge de Desconto Aplicado no Card */
       .discount-flash-badge {
         display: inline-flex;
         align-items: center;
+        justify-content: center;
         gap: 6px;
-        background: linear-gradient(135deg, #FEF2F2 0%, #FEE2E2 100%);
-        color: #DC2626;
-        border: 1.5px solid #FECACA;
-        padding: 5px 14px;
-        border-radius: 9999px;
-        font-family: var(--fonte-titulo);
-        font-size: 0.88rem;
+        background: #ECFDF5;
+        color: #065F46;
+        border: 1px solid #A7F3D0;
+        padding: 5px 12px;
+        border-radius: 8px;
+        font-family: var(--fonte-corpo);
+        font-size: 0.78rem;
         font-weight: 800;
-        margin-bottom: 8px;
-        box-shadow: 0 2px 8px rgba(220, 38, 38, 0.12);
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        margin-bottom: 2px;
       }
 
     </style>
@@ -3109,11 +3261,12 @@
             <div class="price-strike-tag" id="hero-strike-box" style="display: none;">
               <span class="strike-label">DE</span>
               <span class="strike-value" id="hero-strike-val">R$ 20,00</span>
-              <span class="strike-badge" id="hero-strike-pct">-50% OFF</span>
+              <span class="strike-badge" id="hero-strike-pct">-30% OFF</span>
             </div>
             <span class="hero-price-highlight" id="hero-price-val">por apenas R$ 20,00</span>
-            <div class="hero-timer-note" id="hero-timer-note" style="display: none; width: 100%; text-align: center; font-size: 0.88rem; font-weight: 800; color: #DC2626; margin-top: 4px;">
-              ⚡ Preço de R$ 10,00 reservado por: <span class="discount-countdown-text">29:59</span>
+            <div class="hero-timer-note" id="hero-timer-note" style="display: none;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span>Valor de R$ 14,00 reservado por: <strong class="discount-countdown-text">29:59</strong></span>
             </div>
           </div>
 
@@ -3562,82 +3715,92 @@
       </div>
     </section>
 
-    <!-- 10. CARD DE OFERTA (TEMA VERMELHO - DESTAQUE MÁXIMO) -->
+    <!-- 10. CARD DE OFERTA (TEMA VERMELHO - DESIGN EDITORIAL ELEVADO) -->
     <section class="offer-section theme-red reveal" id="comprar">
       <div class="container">
         <div class="offer-card" id="offer-card">
-          <div class="offer-ribbon" id="offer-ribbon">
-            🎄 OFERTA DE NATAL
-          </div>
+          <div class="offer-grid">
+            <!-- Coluna Esquerda: Produto e Benefícios -->
+            <div class="offer-left">
+              <div class="offer-mockup-thumb">
+                <img src="/assets/aistudio/_300_Christmas_Coloring_Pages_Setup_59191e83.png" alt="Livro de Colorir de Natal - Oferta Especial" loading="lazy" />
+              </div>
 
-          <!-- Mockup do livro dentro da oferta -->
-          <div class="offer-mockup-thumb">
-            <img src="/assets/aistudio/_300_Christmas_Coloring_Pages_Setup_59191e83.png" alt="Livro de Colorir de Natal - Oferta Especial" loading="lazy" />
-          </div>
+              <h2 class="offer-title">Livro de Colorir de Natal</h2>
+              <p class="offer-subtitle">Acesso vitalício e ilimitado a todos os +300 desenhos</p>
 
-          <h2 style="font-size: clamp(1.8rem, 4.5vw, 2.4rem); color: var(--cor-vermelho); margin-bottom: 6px;">
-            Livro de Colorir de Natal
-          </h2>
-          <p style="color: var(--cor-texto-suave); font-weight: 700;">Acesso vitalício e ilimitado a todos os +300 desenhos</p>
-
-          <!-- Checklist com checks verdes -->
-          <ul class="offer-checklist">
-            <li>
-              <span class="check-icon">✓</span>
-              <span>Mais de 300 desenhos para colorir em alta resolução</span>
-            </li>
-            <li>
-              <span class="check-icon">✓</span>
-              <span>PDF pronto para imprimir em folha A4 comum</span>
-            </li>
-            <li>
-              <span class="check-icon">✓</span>
-              <span>Use quantas vezes quiser com irmãos e amigos</span>
-            </li>
-            <li>
-              <span class="check-icon">✓</span>
-              <span>Acesso imediato no seu e-mail após aprovação</span>
-            </li>
-          </ul>
-
-          <!-- Preço grande -->
-          <div class="offer-price-area" id="offer-price-area">
-            <div class="discount-flash-badge" id="offer-discount-badge" style="display: none;">
-              🎉 50% DE DESCONTO LIBERADO: R$ 10,00
+              <ul class="offer-checklist">
+                <li>
+                  <span class="check-icon">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Mais de 300 desenhos para colorir em alta resolução</span>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>PDF pronto para imprimir em folha A4 comum</span>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Use quantas vezes quiser com irmãos e amigos</span>
+                </li>
+                <li>
+                  <span class="check-icon">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  </span>
+                  <span>Acesso imediato no seu e-mail após aprovação</span>
+                </li>
+              </ul>
             </div>
-            <div class="price-strike-tag" style="margin-bottom: 8px; display: none;" id="offer-strike-box">
-              <span class="strike-label">DE</span>
-              <span class="strike-value" id="offer-strike-val">R$ 20,00</span>
-              <span class="strike-badge" id="offer-strike-pct">-50% OFF</span>
-            </div>
-            <div class="offer-price-main" id="offer-price-val">R$ 20,00</div>
-            <div class="offer-price-sub" id="offer-price-sub">Pagamento único, sem mensalidade</div>
-            <div class="offer-timer-notice" id="offer-timer-notice" style="display: none; font-size: 0.92rem; font-weight: 800; color: #DC2626; margin-top: 8px;">
-              ⚡ Preço de R$ 10,00 reservado por: <span class="discount-countdown-text">29:59</span>
-            </div>
-          </div>
 
-          <!-- Botão grande de compra CTA (com presente 🎁) -->
-          <a href="https://pay.cakto.com.br/mpghbv2_1253895" class="btn-cta cta-trigger" id="offer-cta-btn" style="width: 100%; max-width: 440px; font-size: 1.35rem; padding: 20px 32px;">
-            COMPRAR AGORA 🎁
-          </a>
+            <!-- Coluna Direita: Painel de Oferta e Checkout -->
+            <div class="offer-right">
+              <div class="offer-ribbon" id="offer-ribbon">
+                Edição Especial de Natal
+              </div>
 
-          <!-- Mini selos de segurança abaixo com SVGs profissionais -->
-          <div class="security-seals-grid">
-            <span>
-              <svg class="seal-icon-svg" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-              Compra 100% Segura
-            </span>
-            <span>•</span>
-            <span>
-              <svg class="seal-icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-              Envio Imediato via E-mail
-            </span>
-            <span>•</span>
-            <span>
-              <svg class="seal-icon-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
-              Formato PDF
-            </span>
+              <div class="offer-price-area" id="offer-price-area">
+                <div class="discount-flash-badge" id="offer-discount-badge" style="display: none;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Desconto exclusivo aplicado</span>
+                </div>
+                <div class="price-strike-tag" style="display: none;" id="offer-strike-box">
+                  <span class="strike-label">De</span>
+                  <span class="strike-value" id="offer-strike-val">R$ 20,00</span>
+                  <span class="strike-badge" id="offer-strike-pct">-30% OFF</span>
+                </div>
+                <div class="offer-price-main" id="offer-price-val">R$ 20,00</div>
+                <div class="offer-price-sub" id="offer-price-sub">Pagamento único • Acesso vitalício</div>
+                <div class="offer-timer-notice" id="offer-timer-notice" style="display: none;">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>Reservado por: <strong class="discount-countdown-text">29:59</strong></span>
+                </div>
+              </div>
+
+              <a href="https://pay.cakto.com.br/mpghbv2_1253895" class="btn-cta offer-cta-btn cta-trigger" id="offer-cta-btn">
+                <span>GARANTIR MEU LIVRO AGORA</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+
+              <div class="security-seals-grid">
+                <span>
+                  <svg class="seal-icon-svg" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  Compra Segura
+                </span>
+                <span>
+                  <svg class="seal-icon-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  Envio Imediato
+                </span>
+                <span>
+                  <svg class="seal-icon-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                  PDF A4
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -3788,7 +3951,7 @@
       </a>
     </div>
 
-    <!-- ANIMAÇÃO RELÂMPAGO PURA NO MEIO DA TELA (SEM JANELA/SEM BOX - APENAS TEXTO E CORTE PROFISSIONAL: R$ 20,00 -> R$ 10,00) -->
+    <!-- ANIMAÇÃO RELÂMPAGO PURA NO MEIO DA TELA (SEM JANELA/SEM BOX - APENAS TEXTO E CORTE PROFISSIONAL: R$ 20,00 -> R$ 14,00) -->
     <div id="flash-discount-overlay" class="flash-discount-overlay" aria-hidden="true">
       <div class="flash-discount-stage">
         
@@ -3797,7 +3960,7 @@
           DESCONTO EXCLUSIVO LIBERADO
         </div>
 
-        <!-- Bloco Central: R$ 20,00 Cortado e R$ 10,00 Novo -->
+        <!-- Bloco Central: R$ 20,00 Cortado e R$ 14,00 Novo -->
         <div class="flash-vertical-numbers">
           
           <!-- Valor R$ 20,00 em Vermelho sendo Cortado -->
@@ -3808,10 +3971,10 @@
             <div class="flash-black-slash" id="flash-black-slash"></div>
           </div>
 
-          <!-- Novo Valor R$ 10,00 em Verde Gigante Surgindo Logo Abaixo -->
+          <!-- Novo Valor R$ 14,00 em Verde Gigante Surgindo Logo Abaixo -->
           <div class="flash-new-price-row">
             <span class="flash-currency-prefix new">R$</span>
-            <span class="flash-new-val">10,00</span>
+            <span class="flash-new-val">14,00</span>
           </div>
 
         </div>
@@ -3831,7 +3994,7 @@
         <span style="font-size: 2.8rem;">🎁</span>
         <h3 style="color: var(--cor-vermelho); margin: 10px 0 6px; font-size: 1.5rem;">Pronto para o Checkout</h3>
         <p style="color: var(--cor-texto-suave); font-weight: 600; margin-bottom: 20px;">
-          Esta página está configurada para direcionar para seu link de pagamento de <strong id="modal-price-val">R$ 10,00</strong>.
+          Esta página está configurada para direcionar para seu link de pagamento de <strong id="modal-price-val">R$ 14,00</strong>.
         </p>
         <p style="font-size: 0.88rem; background: #FFF8EE; padding: 12px; border-radius: 12px; border: 1px solid var(--cor-borda); margin-bottom: 22px; color: #7A5310;">
           Para colocar seu link real da Kiwify, Hotmart ou Eduzz, basta alterar a variável <code>CHECKOUT_URL</code> no script deste arquivo.
@@ -4518,7 +4681,7 @@
 
             e.preventDefault();
             if (CHECKOUT_URL && CHECKOUT_URL !== "https://pay.hotmart.com/SEU_CHECKOUT_AQUI") {
-              const currentValue = document.body.classList.contains('discount-unlocked') ? 10.00 : 20.00;
+              const currentValue = document.body.classList.contains('discount-unlocked') ? 14.00 : 20.00;
               if (typeof fbq === 'function') {
                 fbq('track', 'InitiateCheckout', {
                   content_name: 'Livro de Colorir de Natal',
@@ -5206,7 +5369,7 @@
           countdownTimer = setInterval(tick, 1000);
         }
 
-        // 6. Atualiza o DOM para R$ 10,00 em todos os elementos da página
+        // 6. Atualiza o DOM para R$ 14,00 em todos os elementos da página
         function applyDiscountDOM() {
           document.body.classList.add('discount-unlocked');
 
@@ -5217,23 +5380,23 @@
           if (heroStrikeBox) {
             heroStrikeBox.style.display = "inline-flex";
             heroStrikeBox.innerHTML = `
-              <span class="strike-label">DE</span>
-              <span class="strike-value" style="text-decoration: line-through; color: #EF4444; font-weight: 800;">R$ 20,00</span>
-              <span class="strike-badge" style="background: #10B981;">-50% OFF</span>
+              <span class="strike-label">De</span>
+              <span class="strike-value">R$ 20,00</span>
+              <span class="strike-badge">-30% OFF</span>
             `;
           }
           if (heroPriceVal) {
-            heroPriceVal.textContent = "por apenas R$ 10,00";
+            heroPriceVal.textContent = "por apenas R$ 14,00";
           }
           if (heroTimerNote) {
-            heroTimerNote.style.display = "block";
-            heroTimerNote.innerHTML = `⚡ Preço de R$ 10,00 reservado por: <span class="discount-countdown-text">29:59</span>`;
+            heroTimerNote.style.display = "inline-flex";
+            heroTimerNote.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>Valor de R$ 14,00 reservado por: <strong class="discount-countdown-text">29:59</strong></span>`;
           }
 
           // 3 Passos
           const stepPrice = document.getElementById('step-price-text');
           if (stepPrice) {
-            stepPrice.innerHTML = 'Compre por apenas <strong style="color: #059669;">R$ 10,00</strong>';
+            stepPrice.innerHTML = 'Compre por apenas <strong style="color: #059669;">R$ 14,00</strong>';
           }
 
           // Card de Oferta Principal
@@ -5245,59 +5408,59 @@
           const offerTimerNotice = document.getElementById('offer-timer-notice');
           const offerCtaBtn = document.getElementById('offer-cta-btn');
 
-          if (offerRibbon) offerRibbon.innerHTML = "🎁 OFERTA COM 50% DE DESCONTO (R$ 10,00)";
+          if (offerRibbon) offerRibbon.textContent = "Oferta Especial • 30% OFF";
           if (offerDiscountBadge) {
             offerDiscountBadge.style.display = "inline-flex";
-            offerDiscountBadge.textContent = "🎉 50% DE DESCONTO LIBERADO: R$ 10,00";
+            offerDiscountBadge.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Desconto exclusivo aplicado</span>`;
           }
           if (offerStrikeBox) {
             offerStrikeBox.style.display = "inline-flex";
             offerStrikeBox.innerHTML = `
-              <span class="strike-label">DE</span>
-              <span class="strike-value" style="color: #DC2626; text-decoration: line-through; font-weight: 800;">R$ 20,00</span>
-              <span class="strike-badge" style="background: #059669;">-50% OFF (R$ 10,00)</span>
+              <span class="strike-label">De</span>
+              <span class="strike-value">R$ 20,00</span>
+              <span class="strike-badge">-30% OFF</span>
             `;
           }
-          if (offerPriceVal) offerPriceVal.textContent = "R$ 10,00";
-          if (offerPriceSub) offerPriceSub.textContent = "Pagamento único de R$ 10,00, sem mensalidade";
+          if (offerPriceVal) offerPriceVal.textContent = "R$ 14,00";
+          if (offerPriceSub) offerPriceSub.textContent = "Pagamento único • Acesso vitalício";
           if (offerTimerNotice) {
-            offerTimerNotice.style.display = "block";
-            offerTimerNotice.innerHTML = `⚡ Preço de R$ 10,00 reservado por: <span class="discount-countdown-text">29:59</span>`;
+            offerTimerNotice.style.display = "inline-flex";
+            offerTimerNotice.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span>Reservado por: <strong class="discount-countdown-text">29:59</strong></span>`;
           }
-          if (offerCtaBtn) offerCtaBtn.innerHTML = "COMPRAR POR R$ 10,00 AGORA 🎁";
+          if (offerCtaBtn) offerCtaBtn.innerHTML = `<span>COMPRAR POR R$ 14,00</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`;
 
           // Barra Mobile Fixa (Sticky)
           const stickyPriceVal = document.getElementById('sticky-price-val');
           const stickyTimerVal = document.getElementById('sticky-timer-val');
           const stickyBtnText = document.getElementById('sticky-btn-text');
           if (stickyPriceVal) {
-            stickyPriceVal.innerHTML = `<span style="font-size: 0.82rem; text-decoration: line-through; opacity: 0.65; margin-right: 4px; color: #64748B;">R$ 20,00</span> <strong style="color: #059669; font-size: 1.25rem;">R$ 10,00</strong>`;
+            stickyPriceVal.innerHTML = `<span style="font-size: 0.82rem; text-decoration: line-through; opacity: 0.65; margin-right: 4px; color: #64748B;">R$ 20,00</span> <strong style="color: #059669; font-size: 1.25rem;">R$ 14,00</strong>`;
           }
           if (stickyTimerVal) stickyTimerVal.style.display = "inline-block";
-          if (stickyBtnText) stickyBtnText.textContent = "QUERO POR R$ 10,00 🎅";
+          if (stickyBtnText) stickyBtnText.textContent = "QUERO POR R$ 14,00 🎅";
 
           // CTA Final
           const finalCtaTitle = document.getElementById('final-cta-title');
           const finalCtaBtn = document.getElementById('final-cta-btn');
-          if (finalCtaTitle) finalCtaTitle.innerHTML = 'Garanta o Natal das crianças por apenas <span style="color: #6EE7B7;">R$ 10,00</span>';
-          if (finalCtaBtn) finalCtaBtn.innerHTML = 'QUERO MEU LIVRO POR R$ 10,00 🎅';
+          if (finalCtaTitle) finalCtaTitle.innerHTML = 'Garanta o Natal das crianças por apenas <span style="color: #6EE7B7;">R$ 14,00</span>';
+          if (finalCtaBtn) finalCtaBtn.innerHTML = 'QUERO MEU LIVRO POR R$ 14,00 🎅';
 
           // FAQ
           const faqPriceText = document.getElementById('faq-price-text');
           if (faqPriceText) {
-            faqPriceText.textContent = "Sim, pagamento único de apenas R$ 10,00 com a oferta exclusiva liberada. Não existe nenhuma mensalidade ou cobrança recorrente.";
+            faqPriceText.textContent = "Sim, pagamento único de apenas R$ 14,00 com a oferta exclusiva liberada. Não existe nenhuma mensalidade ou cobrança recorrente.";
           }
 
           // Modal informativo
           const modalPriceVal = document.getElementById('modal-price-val');
-          if (modalPriceVal) modalPriceVal.textContent = "R$ 10,00";
+          if (modalPriceVal) modalPriceVal.textContent = "R$ 14,00";
         }
 
         // 7. Dispara a Animação Rápida Centralizada Exatamente no Meio da Tela (Sem Popup/Sem Janela)
         function triggerCelebrationDiscount(showAnimation = true) {
           if (isUnlocked) return;
           isUnlocked = true;
-          sessionStorage.setItem('desconto_1000_unlocked', 'true');
+          sessionStorage.setItem('desconto_1400_unlocked', 'true');
 
           applyDiscountDOM();
           startDiscountTimer();
@@ -5401,6 +5564,7 @@
           sessionStorage.removeItem('desconto_799_endtime');
           sessionStorage.removeItem('desconto_1000_unlocked');
           sessionStorage.removeItem('desconto_1000_endtime');
+          sessionStorage.removeItem('desconto_1400_unlocked');
         } catch (e) {}
 
         setupCountdown();
